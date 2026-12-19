@@ -1,0 +1,105 @@
+config:
+  registry: host.docker.internal:32768
+  tls: disabled
+  repo1: conformance/olareg/dnoxn6w6774m/repo1
+  repo2: conformance/olareg/dnoxn6w6774m/repo2
+  username: ""
+  password: ""
+  cacheAuth: true
+  logging: warn
+  apis:
+    ping: true
+    pull: true
+    push: true
+    blobs:
+      atomic: true
+      delete: true
+      digestHeader: true
+      mountAnonymous: true
+      uploadCancel: true
+    manifests:
+      atomic: true
+      delete: true
+      digestHeader: true
+      tagParam: true
+    tags:
+      atomic: true
+      delete: true
+      list: true
+    referrer: true
+  data:
+    image: true
+    index: true
+    indexList: true
+    sparse: false
+    artifact: true
+    subject: true
+    subjectMissing: true
+    artifactList: true
+    subjectList: true
+    dataField: true
+    nondistributable: true
+    customFields: true
+    noLayers: true
+    emptyBlob: true
+    sha512: true
+  roData:
+    tags: []
+    manifests: []
+    blobs: []
+    referrers: []
+  resultsDir: /results
+  version: "1.1"
+  commit: 967efdc079b91785ad18c77cc4f8991a47feefbf
+apis:
+  Blob anonymous mount: FAIL
+  Blob chunked: FAIL
+  Blob delete: FAIL
+  Blob delete atomic: Skip
+  Blob get: FAIL
+  Blob get range: FAIL
+  Blob head: FAIL
+  Blob mount: FAIL
+  Blob post only: FAIL
+  Blob post put: FAIL
+  Blob push: FAIL
+  Blob streaming: FAIL
+  Blob upload cancel: FAIL
+  Manifest delete: FAIL
+  Manifest delete atomic: Skip
+  Manifest get by digest: FAIL
+  Manifest get by tag: FAIL
+  Manifest head by digest: FAIL
+  Manifest head by tag: FAIL
+  Manifest put by digest: FAIL
+  Manifest put by tag: FAIL
+  Manifest put with subject: FAIL
+  Manifest put with tag params: FAIL
+  Ping: FAIL
+  Referrers: FAIL
+  Tag listing: FAIL
+data:
+  Artifact: FAIL
+  Artifact Index: FAIL
+  Artifact without Layers: FAIL
+  Artifacts with Subject: FAIL
+  Bad Digest Image: FAIL
+  Blobs sha256: FAIL
+  Blobs sha512: FAIL
+  Custom Fields: FAIL
+  Data Field: FAIL
+  Digest Algorithm sha512: FAIL
+  Empty Index: FAIL
+  Image: FAIL
+  Image Uncompressed: FAIL
+  Image with Large Manifest: FAIL
+  Index: FAIL
+  Index with Subject: FAIL
+  Invalid Manifest Digest: FAIL
+  Missing Subject: FAIL
+  Nested Index: FAIL
+  No Layers: FAIL
+  Non-distributable Layers: FAIL
+  Sparse Manifests: Disabled
+  Tag Param: FAIL
+  Tag Param sha512: FAIL
