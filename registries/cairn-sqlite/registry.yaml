@@ -6,6 +6,6 @@ version: sqlite
 notes: ohseeeye/cairn backed by SQLite metadata and filesystem blob storage.
 
 target:
-  image: ohseeeye/registry:sqlite
+  image: ohseeeye/cairn:sqlite
   port: 5000
   healthcheck: /v2/

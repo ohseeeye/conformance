@@ -23,7 +23,7 @@ func TestGenerateSite(t *testing.T) {
 				Homepage: "https://github.com/ohseeeye/cairn",
 				Tier:     config.TierSelfHosted,
 				Version:  "sqlite",
-				Image:    "ohseeeye/registry:sqlite",
+				Image:    "ohseeeye/cairn:sqlite",
 			},
 			Spec: results.SpecInfo{
 				Version: "1.1",
