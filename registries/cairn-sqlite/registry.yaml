@@ -1,0 +1,11 @@
+id: cairn-sqlite
+name: Cairn (SQLite)
+homepage: https://github.com/ohseeeye/registry
+tier: self-hosted
+version: sqlite
+notes: ohseeeye/registry backed by SQLite metadata and filesystem blob storage.
+
+target:
+  image: ohseeeye/registry:sqlite
+  port: 5000
+  healthcheck: /v2/

@@ -1,0 +1,16 @@
+id: olareg
+name: olareg
+homepage: https://github.com/olareg/olareg
+tier: self-hosted
+version: latest
+notes: Lightweight OCI registry by regclient / olareg.
+
+target:
+  image: ghcr.io/olareg/olareg:latest
+  port: 5000
+  args:
+    - serve
+    - --port
+    - "5000"
+    - --api-delete
+  healthcheck: /v2/

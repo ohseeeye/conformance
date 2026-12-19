@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Registry.Name }} &middot; OCI Distribution Conformance</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <div class="container">
+    <a class="breadcrumb" href="../../">&larr; All Registries</a>
+
+    <header class="detail-header">
+      <div class="detail-title-row">
+        <h1>{{ .Registry.Name }}</h1>
+        {{ if .Registry.Version }}<span class="tier-badge">{{ .Registry.Version }}</span>{{ end }}
+        <span class="tier-badge">{{ tierLabel .Registry.Tier }}</span>
+      </div>
+      {{ if .Registry.Notes }}<p class="subtitle" style="margin-top:6px;">{{ .Registry.Notes }}</p>{{ end }}
+      <div class="meta-strip">
+        {{ if .Registry.Homepage }}<span><a href="{{ .Registry.Homepage }}">{{ .Registry.Homepage }}</a></span>{{ end }}
+        {{ if .Spec.Version }}<span>Spec: <code>v{{ .Spec.Version }}</code>{{ if .Spec.Commit }} (<code>{{ shortSHA .Spec.Commit }}</code>){{ end }}</span>{{ end }}
+        {{ if .Registry.Image }}<span>Image: <code>{{ .Registry.Image }}</code>{{ if .Registry.ImageDigest }} <code>{{ shortDigest .Registry.ImageDigest }}</code>{{ end }}</span>{{ end }}
+        {{ if not .Run.Timestamp.IsZero }}<span>Tested: {{ .Run.Timestamp.Format "2006-01-02 15:04 UTC" }} ({{ printf "%.1fs" .Run.DurationSeconds }})</span>{{ end }}
+        <span>
+          Raw:
+          <a href="latest.json">JSON</a>
+          {{- if .Run.HasRawYAML }} &middot; <a href="results.yaml">YAML</a>{{ end }}
+          {{- if .Run.HasHTMLReport }} &middot; <a href="report.html">Upstream HTML</a>{{ end }}
+        </span>
+      </div>
+    </header>
+
+    {{ if eq .Run.Status "error" }}
+    <div class="error-box">
+      <strong>Conformance run failed before producing results</strong>
+      <pre>{{ .Run.ErrorMessage }}</pre>
+    </div>
+    {{ else }}
+
+    <section class="cards">
+      <div class="card">
+        <div class="card-label">API Capabilities</div>
+        <div class="card-value">{{ .Summary.APIs.Passed }} / {{ .Summary.APIs.Total }}</div>
+        <div class="card-sub">{{ .Summary.APIs.Failed }} failed &middot; {{ .Summary.APIs.Skipped }} skipped</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Data Types &amp; Formats</div>
+        <div class="card-value">{{ .Summary.Data.Passed }} / {{ .Summary.Data.Total }}</div>
+        <div class="card-sub">{{ .Summary.Data.Failed }} failed &middot; {{ .Summary.Data.Skipped }} skipped{{ if gt .Summary.Data.Disabled 0 }} &middot; {{ .Summary.Data.Disabled }} disabled{{ end }}</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Individual Tests</div>
+        <div class="card-value">{{ printf "%.1f%%" .Summary.Tests.PassRate }}</div>
+        <div class="card-sub">{{ .Summary.Tests.Passed }} passed &middot; {{ .Summary.Tests.Failed }} failed &middot; {{ .Summary.Tests.Skipped }} skipped</div>
+      </div>
+    </section>
+
+    <details class="box">
+      <summary>
+        <span>Test Configuration &amp; Reproduce Locally</span>
+        <span class="tier-badge">TLS: {{ or .Run.TLS "disabled" }}</span>
+      </summary>
+      <div class="box-body">
+        {{ if .Run.ConfigOverrides }}
+        <div><strong>Conformance overrides:</strong></div>
+        <pre class="code">{{ range $k, $v := .Run.ConfigOverrides }}{{ $k }}={{ $v }}
+{{ end }}</pre>
+        {{ else }}
+        <div class="subtitle">Default OCI Distribution Spec v{{ or .Spec.Version "1.1" }} configuration (no overrides).</div>
+        {{ end }}
+        <div style="margin-top:10px;"><strong>Reproduce locally:</strong></div>
+        <pre class="code">go run ./cmd/runner run {{ .Registry.ID }}</pre>
+      </div>
+    </details>
+
+    {{ if .APIs }}
+    <h2 class="section-title">API Capabilities</h2>
+    <div class="cap-grid">
+      {{ range .APIs }}
+      <div class="cap-item">
+        <span>{{ .Name }}</span>
+        <span class="pill {{ statusPillClass .Status }}">{{ .Status }}</span>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    {{ if .Data }}
+    <h2 class="section-title">Data &amp; Artifact Support</h2>
+    <div class="cap-grid">
+      {{ range .Data }}
+      <div class="cap-item">
+        <span>{{ .Name }}</span>
+        <span class="pill {{ statusPillClass .Status }}">{{ .Status }}</span>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    <h2 class="section-title">Detailed Test Results</h2>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All ({{ .Summary.Tests.Total }})</button>
+      <button class="filter-btn" data-filter="failed">Failed ({{ .Summary.Tests.Failed }})</button>
+      <button class="filter-btn" data-filter="passed">Passed ({{ .Summary.Tests.Passed }})</button>
+      <button class="filter-btn" data-filter="skipped">Skipped ({{ .Summary.Tests.Skipped }})</button>
+    </div>
+
+    {{ range .Groups }}
+    <details class="box test-group" {{ if gt .Failed 0 }}open{{ end }}>
+      <summary>
+        <span>{{ .Name }}</span>
+        <span>
+          <span class="pill {{ if gt .Failed 0 }}pill-fail{{ else }}pill-pass{{ end }}">
+            {{ .Passed }}/{{ .Total }}{{ if gt .Failed 0 }} ({{ .Failed }} fail){{ end }}
+          </span>
+        </span>
+      </summary>
+      <ul class="case-list">
+        {{ range .Cases }}
+        <li class="case-row" data-status="{{ .Status }}">
+          <div class="case-head">
+            <div class="case-left">
+              <span class="pill {{ statusPillClass .Status }}">{{ upper .Status }}</span>
+              <span class="case-name">{{ .Name }}</span>
+            </div>
+            <span class="case-time">{{ formatDuration .DurationSeconds }}</span>
+          </div>
+          {{ if .Message }}
+          <pre class="case-msg">{{ .Message }}</pre>
+          {{ end }}
+          {{ if .Trace }}
+          <details class="trace-toggle">
+            <summary>HTTP Request / Response Trace</summary>
+            <pre class="code">{{ .Trace }}</pre>
+          </details>
+          {{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </details>
+    {{ end }}
+
+    {{ end }}
+
+    <footer class="footer">
+      <span><a href="../../">&larr; Back to Summary</a></span>
+      <span>Maintained by <a href="https://github.com/ohseeeye">ohseeeye</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const groups = document.querySelectorAll('.test-group');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          groups.forEach(function (group) {
+            const rows = group.querySelectorAll('.case-row');
+            let visible = 0;
+            rows.forEach(function (row) {
+              const show = filter === 'all' || row.getAttribute('data-status') === filter;
+              row.classList.toggle('hidden', !show);
+              if (show) visible++;
+            });
+            group.classList.toggle('hidden', visible === 0);
+            if (filter === 'failed' && visible > 0) group.open = true;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

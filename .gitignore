@@ -1,0 +1,10 @@
+# Build outputs
+/bin/
+/dist/
+/site/
+/results/
+
+# Local IDE / OS files
+.DS_Store
+.idea/
+*.local.md

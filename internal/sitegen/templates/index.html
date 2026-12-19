@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCI Distribution Conformance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div>
+        <h1>OCI Distribution Conformance</h1>
+        <p class="subtitle">
+          Automated conformance results from the official <code>opencontainers/distribution-spec</code> suite
+          {{- if .SpecVersion }} &middot; Spec v{{ .SpecVersion }}{{ end }}
+          {{- if .SpecCommit }} (<code>{{ shortSHA .SpecCommit }}</code>){{ end }}
+          {{- if not .GeneratedAt.IsZero }} &middot; Updated {{ .GeneratedAt.Format "2006-01-02" }}{{ end }}
+        </p>
+      </div>
+      <nav class="header-links">
+        <a href="https://github.com/ohseeeye/conformance">GitHub</a>
+        <a href="https://github.com/opencontainers/distribution-spec">OCI Spec</a>
+      </nav>
+    </header>
+
+    {{ template "tierTable" (dict "Title" "Self-Hosted / Open Source" "Items" .SelfHosted "Empty" "No self-hosted results yet.") }}
+    {{ template "tierTable" (dict "Title" "Hosted / Commercial" "Items" .Managed "Empty" "No hosted registry results yet.") }}
+
+    <footer class="footer">
+      <span>Maintained by <a href="https://github.com/ohseeeye">ohseeeye</a></span>
+      <span>Click any registry for full API capabilities, test breakdown, and raw report.</span>
+    </footer>
+  </div>
+</body>
+</html>
+
+{{ define "tierTable" }}
+<h2 class="section-title">{{ .Title }}</h2>
+<div class="table-wrap">
+  {{ if .Items }}
+  <table class="summary">
+    <thead>
+      <tr>
+        <th>Registry</th>
+        <th>APIs</th>
+        <th>Data</th>
+        <th>Tests</th>
+        <th>Pass Rate</th>
+        <th>Tested</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ range .Items }}
+      <tr>
+        <td>
+          <a class="reg-name" href="registries/{{ .Registry.ID }}/">{{ .Registry.Name }}</a>
+          <span class="reg-meta">
+            {{- if .Registry.Version }}{{ .Registry.Version }}{{ end }}
+            {{- if .Run.ConfigOverrides }}<span title="Custom conformance flags configured">&#9881;</span>{{ end }}
+          </span>
+        </td>
+        {{ if eq .Run.Status "error" }}
+        <td colspan="4"><span class="pill pill-fail">RUN ERROR</span></td>
+        <td>{{ formatDate .Run.Timestamp }} &#9888;</td>
+        {{ else }}
+        <td>
+          <span class="pill {{ capPillClass .Summary.APIs }}">
+            {{ if eq .Summary.APIs.Failed 0 }}&#10003;{{ else }}&#10007;{{ end }}
+            {{ .Summary.APIs.Passed }}/{{ .Summary.APIs.Total }}
+          </span>
+        </td>
+        <td>
+          <span class="pill {{ capPillClass .Summary.Data }}">
+            {{ if eq .Summary.Data.Failed 0 }}&#10003;{{ else }}&#10007;{{ end }}
+            {{ .Summary.Data.Passed }}/{{ .Summary.Data.Total }}
+          </span>
+        </td>
+        <td>
+          <span class="pill {{ testPillClass .Summary.Tests }}">
+            {{ .Summary.Tests.Passed }}/{{ .Summary.Tests.Total }}
+            {{- if gt .Summary.Tests.Failed 0 }} ({{ .Summary.Tests.Failed }} fail){{ end }}
+          </span>
+        </td>
+        <td>{{ printf "%.1f%%" .Summary.Tests.PassRate }}</td>
+        <td>{{ formatDate .Run.Timestamp }}</td>
+        {{ end }}
+      </tr>
+      {{ end }}
+    </tbody>
+  </table>
+  {{ else }}
+  <div class="empty-state">{{ .Empty }}</div>
+  {{ end }}
+</div>
+{{ end }}

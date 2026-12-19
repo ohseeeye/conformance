@@ -1,0 +1,11 @@
+id: zot
+name: Zot
+homepage: https://zotregistry.dev
+tier: self-hosted
+version: latest
+notes: CNCF OCI-native container image registry (zot-minimal).
+
+target:
+  image: ghcr.io/project-zot/zot-minimal:latest
+  port: 5000
+  healthcheck: /v2/

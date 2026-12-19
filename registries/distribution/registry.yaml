@@ -1,0 +1,13 @@
+id: distribution
+name: CNCF Distribution
+homepage: https://github.com/distribution/distribution
+tier: self-hosted
+version: "3"
+notes: Official CNCF distribution/distribution (v3) with delete API enabled.
+
+target:
+  image: registry:3
+  port: 5000
+  env:
+    REGISTRY_STORAGE_DELETE_ENABLED: "true"
+  healthcheck: /v2/

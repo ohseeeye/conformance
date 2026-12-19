@@ -1,0 +1,13 @@
+id: dockerhub
+name: Docker Hub
+homepage: https://hub.docker.com
+tier: managed
+notes: Tested against dedicated conformance repositories under the configured Docker Hub namespace.
+
+target:
+  registry: registry-1.docker.io
+  tls: enabled
+  repo1: ${DOCKERHUB_NAMESPACE}/conformance-repo1
+  repo2: ${DOCKERHUB_NAMESPACE}/conformance-repo2
+  username_env: DOCKERHUB_USERNAME
+  password_env: DOCKERHUB_PASSWORD

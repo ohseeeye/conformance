@@ -1,0 +1,13 @@
+id: gar
+name: Google Artifact Registry
+homepage: https://cloud.google.com/artifact-registry
+tier: managed
+notes: Tested via Workload Identity Federation against a dedicated Artifact Registry repository.
+
+target:
+  registry: ${GAR_REGISTRY}
+  tls: enabled
+  repo1: ${GAR_PROJECT}/${GAR_REPOSITORY}/conformance-{run_id}-repo1
+  repo2: ${GAR_PROJECT}/${GAR_REPOSITORY}/conformance-{run_id}-repo2
+  username_env: GAR_USERNAME
+  password_env: GAR_PASSWORD

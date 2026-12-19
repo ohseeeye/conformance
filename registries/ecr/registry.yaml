@@ -1,0 +1,15 @@
+id: ecr
+name: AWS ECR
+homepage: https://aws.amazon.com/ecr/
+tier: managed
+notes: Tested via OIDC against ephemeral ECR repositories created per run.
+
+target:
+  registry: ${ECR_REGISTRY}
+  tls: enabled
+  repo1: conformance/{run_id}/repo1
+  repo2: conformance/{run_id}/repo2
+  username_env: ECR_USERNAME
+  password_env: ECR_PASSWORD
+  setup_script: setup.sh
+  teardown_script: teardown.sh
