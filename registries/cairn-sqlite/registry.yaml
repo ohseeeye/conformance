@@ -1,9 +1,9 @@
 id: cairn-sqlite
 name: Cairn (SQLite)
-homepage: https://github.com/ohseeeye/registry
+homepage: https://github.com/ohseeeye/cairn
 tier: self-hosted
 version: sqlite
-notes: ohseeeye/registry backed by SQLite metadata and filesystem blob storage.
+notes: ohseeeye/cairn backed by SQLite metadata and filesystem blob storage.
 
 target:
   image: ohseeeye/registry:sqlite

@@ -20,7 +20,7 @@ func TestGenerateSite(t *testing.T) {
 			Registry: results.RegistryInfo{
 				ID:       "cairn-sqlite",
 				Name:     "Cairn (SQLite)",
-				Homepage: "https://github.com/ohseeeye/registry",
+				Homepage: "https://github.com/ohseeeye/cairn",
 				Tier:     config.TierSelfHosted,
 				Version:  "sqlite",
 				Image:    "ohseeeye/registry:sqlite",
