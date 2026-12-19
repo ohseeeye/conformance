@@ -4,7 +4,9 @@ on:
   push:
     branches: [results]
   workflow_run:
-    workflows: ["Run Self-Hosted Conformance"]
+    workflows:
+      - "Run Self-Hosted Conformance"
+      - "Run Managed Conformance"
     types: [completed]
   workflow_dispatch:
 

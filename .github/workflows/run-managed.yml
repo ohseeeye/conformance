@@ -1,0 +1,90 @@
+name: Run Managed Conformance
+
+on:
+  schedule:
+    # Weekly on Sundays at 06:30 UTC
+    - cron: "30 6 * * 0"
+  workflow_dispatch:
+    inputs:
+      registry:
+        description: "Single managed registry ID to run (leave empty for all enabled)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  dockerhub:
+    if: inputs.registry == '' || inputs.registry == 'dockerhub'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: managed-registries
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run conformance for dockerhub
+        env:
+          DOCKERHUB_NAMESPACE: ${{ vars.DOCKERHUB_NAMESPACE || 'ohseeeye' }}
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_PASSWORD: ${{ secrets.DOCKERHUB_PASSWORD }}
+        run: go run ./cmd/runner run --out results dockerhub
+
+      - name: Upload result artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-dockerhub
+          path: results/dockerhub/
+          if-no-files-found: ignore
+
+  commit-results:
+    needs: [dockerhub]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all result artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: result-*
+          path: incoming-results
+
+      - name: Checkout results branch
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          ref: results
+          path: results-repo
+        continue-on-error: true
+
+      - name: Update results branch
+        run: |
+          if [ ! -d results-repo/.git ]; then
+            mkdir -p results-repo
+            cd results-repo
+            git init -b results
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+            cd ..
+          fi
+
+          mkdir -p results-repo/results
+          for dir in incoming-results/result-*; do
+            [ -d "$dir" ] || continue
+            id="${dir#incoming-results/result-}"
+            rm -rf "results-repo/results/$id"
+            mkdir -p "results-repo/results/$id"
+            cp -R "$dir/"* "results-repo/results/$id/"
+          done
+
+          cd results-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update managed conformance results ($(date -u +%Y-%m-%d))"
+            git push origin HEAD:results
+          fi
