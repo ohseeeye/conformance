@@ -92,3 +92,23 @@ Status: 404</system-err>
 		t.Fatal("expected to find failed test case")
 	}
 }
+
+func TestClassifyStatusAttributeOnly(t *testing.T) {
+	status, msg := classifyTestCase(junitTestCase{
+		Name:      "OCI Conformance Test/ping",
+		Status:    "FAIL",
+		SystemOut: "connection refused",
+	})
+	if status != "failed" || msg != "connection refused" {
+		t.Fatalf("got (%q, %q), want (\"failed\", \"connection refused\")", status, msg)
+	}
+
+	status, msg = classifyTestCase(junitTestCase{
+		Name:      "OCI Conformance Test/anon",
+		Status:    "skipped",
+		SystemOut: "fell back to POST+PUT",
+	})
+	if status != "skipped" || msg != "fell back to POST+PUT" {
+		t.Fatalf("got (%q, %q), want (\"skipped\", \"fell back to POST+PUT\")", status, msg)
+	}
+}

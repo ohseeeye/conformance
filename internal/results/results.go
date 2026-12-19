@@ -135,6 +135,7 @@ type junitTestCase struct {
 	Failure   *junitMessage `xml:"failure"`
 	Error     *junitMessage `xml:"error"`
 	Skipped   *junitMessage `xml:"skipped"`
+	SystemOut string        `xml:"system-out"`
 	SystemErr string        `xml:"system-err"`
 }
 
@@ -288,22 +289,35 @@ func splitTestName(full string) (group, name string) {
 }
 
 func classifyTestCase(tc junitTestCase) (status, message string) {
+	sysOut := strings.TrimSpace(tc.SystemOut)
 	if tc.Failure != nil {
-		return "failed", joinMessage(tc.Failure.Message, tc.Failure.Text)
+		return "failed", firstNonEmpty(joinMessage(tc.Failure.Message, tc.Failure.Text), sysOut)
 	}
 	if tc.Error != nil {
-		return "failed", joinMessage(tc.Error.Message, tc.Error.Text)
+		return "failed", firstNonEmpty(joinMessage(tc.Error.Message, tc.Error.Text), sysOut)
 	}
-	if tc.Skipped != nil || strings.EqualFold(tc.Status, "skipped") {
-		if tc.Skipped != nil {
-			return "skipped", joinMessage(tc.Skipped.Message, tc.Skipped.Text)
+	if tc.Skipped != nil {
+		return "skipped", firstNonEmpty(joinMessage(tc.Skipped.Message, tc.Skipped.Text), sysOut)
+	}
+	switch strings.ToLower(strings.TrimSpace(tc.Status)) {
+	case "fail", "failed", "failure", "error", "errored":
+		return "failed", sysOut
+	case "skip", "skipped":
+		return "skipped", sysOut
+	case "", "pass", "passed":
+		return "passed", ""
+	default:
+		return "failed", firstNonEmpty(sysOut, fmt.Sprintf("unknown test status %q", tc.Status))
+	}
+}
+
+func firstNonEmpty(vals ...string) string {
+	for _, v := range vals {
+		if strings.TrimSpace(v) != "" {
+			return strings.TrimSpace(v)
 		}
-		return "skipped", ""
 	}
-	if strings.EqualFold(tc.Status, "failed") || strings.EqualFold(tc.Status, "error") {
-		return "failed", ""
-	}
-	return "passed", ""
+	return ""
 }
 
 func joinMessage(attr, body string) string {

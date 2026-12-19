@@ -82,6 +82,7 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 
 	var (
 		registryHost string
+		dockerNet    string
 		imageDigest  string
 		username     string
 		password     string
@@ -103,7 +104,18 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 		}
 		imageDigest = inspectImageDigest(ctx, reg.Target.Image)
 
-		containerID, hostPort, err := startSelfHosted(ctx, reg, opts.LogWriter)
+		dockerNet = fmt.Sprintf("conformance-%s-%s", reg.ID, runID)
+		if out, err := runCmd(ctx, "", "docker", "network", "create", dockerNet); err != nil {
+			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("creating docker network %s: %w\n%s", dockerNet, err, out))
+		}
+		cleanupFns = append(cleanupFns, func() {
+			rmCtx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+			defer cancel()
+			_, _ = runCmd(rmCtx, "", "docker", "network", "rm", dockerNet)
+		})
+
+		targetName := fmt.Sprintf("target-%s-%s", reg.ID, runID)
+		containerID, hostPort, err := startSelfHosted(ctx, reg, dockerNet, targetName, opts.LogWriter)
 		if err != nil {
 			return writeErrorResult(absOutDir, reg, imageDigest, start, err)
 		}
@@ -119,7 +131,7 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 			logs, _ := runCmd(context.Background(), "", "docker", "logs", "--tail", "50", containerID)
 			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("healthcheck failed: %w\ncontainer logs:\n%s", err, logs))
 		}
-		registryHost = fmt.Sprintf("host.docker.internal:%d", hostPort)
+		registryHost = fmt.Sprintf("%s:%d", targetName, reg.Target.Port)
 
 	case config.TierManaged:
 		host, err := config.ExpandEnv(reg.Target.Registry)
@@ -178,13 +190,15 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 
 	dockerArgs := []string{
 		"run", "--rm",
-		"--add-host=host.docker.internal:host-gateway",
 		"-v", conformanceYAML + ":/work/oci-conformance.yaml:ro",
 		"-v", rawResultsDir + ":/results",
 		"-e", "OCI_REGISTRY=" + registryHost,
 		"-e", "OCI_TLS=" + reg.Target.TLS,
 		"-e", "OCI_REPO1=" + repo1,
 		"-e", "OCI_REPO2=" + repo2,
+	}
+	if dockerNet != "" {
+		dockerArgs = append(dockerArgs, "--network", dockerNet)
 	}
 	if username != "" {
 		dockerArgs = append(dockerArgs, "-e", "OCI_USERNAME="+username)
@@ -315,9 +329,11 @@ func resolveRepos(reg *config.Registry, runID string) (string, string, error) {
 	return repo1, repo2, nil
 }
 
-func startSelfHosted(ctx context.Context, reg *config.Registry, logw io.Writer) (containerID string, hostPort int, err error) {
+func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, containerName string, logw io.Writer) (containerID string, hostPort int, err error) {
 	args := []string{
 		"run", "-d", "--rm",
+		"--name", containerName,
+		"--network", networkName,
 		"-p", fmt.Sprintf("127.0.0.1:0:%d", reg.Target.Port),
 	}
 
