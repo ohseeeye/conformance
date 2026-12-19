@@ -1,8 +1,8 @@
 config:
-  registry: host.docker.internal:32768
+  registry: target-distribution-dnoxwj18srsr:5000
   tls: disabled
-  repo1: conformance/distribution/dnoxn8vk56lz/repo1
-  repo2: conformance/distribution/dnoxn8vk56lz/repo2
+  repo1: conformance/distribution/dnoxwj18srsr/repo1
+  repo2: conformance/distribution/dnoxwj18srsr/repo2
   username: ""
   password: ""
   cacheAuth: true
@@ -54,19 +54,19 @@ config:
 apis:
   Blob anonymous mount: FAIL
   Blob chunked: FAIL
-  Blob delete: FAIL
-  Blob delete atomic: Skip
+  Blob delete: Pass
+  Blob delete atomic: Pass
   Blob get: FAIL
   Blob get range: FAIL
   Blob head: FAIL
   Blob mount: FAIL
-  Blob post only: FAIL
+  Blob post only: Skip
   Blob post put: FAIL
-  Blob push: FAIL
+  Blob push: Pass
   Blob streaming: FAIL
-  Blob upload cancel: FAIL
-  Manifest delete: FAIL
-  Manifest delete atomic: Skip
+  Blob upload cancel: Pass
+  Manifest delete: Pass
+  Manifest delete atomic: Pass
   Manifest get by digest: FAIL
   Manifest get by tag: FAIL
   Manifest head by digest: FAIL
@@ -75,31 +75,33 @@ apis:
   Manifest put by tag: FAIL
   Manifest put with subject: FAIL
   Manifest put with tag params: FAIL
-  Ping: FAIL
+  Ping: Pass
   Referrers: FAIL
+  Tag delete: Pass
+  Tag delete atomic: Pass
   Tag listing: FAIL
 data:
-  Artifact: FAIL
-  Artifact Index: FAIL
-  Artifact without Layers: FAIL
+  Artifact: Pass
+  Artifact Index: Pass
+  Artifact without Layers: Pass
   Artifacts with Subject: FAIL
-  Bad Digest Image: FAIL
-  Blobs sha256: FAIL
+  Bad Digest Image: Pass
+  Blobs sha256: Pass
   Blobs sha512: FAIL
-  Custom Fields: FAIL
-  Data Field: FAIL
+  Custom Fields: Pass
+  Data Field: Pass
   Digest Algorithm sha512: FAIL
-  Empty Index: FAIL
-  Image: FAIL
-  Image Uncompressed: FAIL
-  Image with Large Manifest: FAIL
-  Index: FAIL
+  Empty Index: Pass
+  Image: Pass
+  Image Uncompressed: Pass
+  Image with Large Manifest: Pass
+  Index: Pass
   Index with Subject: FAIL
-  Invalid Manifest Digest: FAIL
+  Invalid Manifest Digest: Pass
   Missing Subject: FAIL
-  Nested Index: FAIL
-  No Layers: FAIL
+  Nested Index: Pass
+  No Layers: Pass
   Non-distributable Layers: FAIL
   Sparse Manifests: Disabled
-  Tag Param: FAIL
+  Tag Param: Pass
   Tag Param sha512: FAIL
