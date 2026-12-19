@@ -23,8 +23,8 @@ go run ./cmd/runner list
 go run ./cmd/runner validate
 
 # Run conformance against a self-hosted registry
-go run ./cmd/runner run cairn-sqlite --out results
-go run ./cmd/runner run zot --out results
+go run ./cmd/runner run --out results cairn-sqlite
+go run ./cmd/runner run --out results zot
 
 # Generate the static site locally
 go run ./cmd/sitegen --results results --out site --cname ""

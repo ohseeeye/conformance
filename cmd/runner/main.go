@@ -61,7 +61,7 @@ func cmdRun(ctx context.Context, args []string) error {
 	timeout := fs.Duration("timeout", 15*time.Minute, "Timeout for conformance execution")
 	runnerImage := fs.String("runner-image", conformance.DefaultRunnerImage, "Conformance runner Docker image tag")
 	failOnTestFailure := fs.Bool("fail-on-test-failure", false, "Exit non-zero when conformance tests fail")
-	if err := fs.Parse(args); err != nil {
+	if err := fs.Parse(reorderFlags(args)); err != nil {
 		return err
 	}
 	if fs.NArg() != 1 {
@@ -106,7 +106,7 @@ func cmdList(args []string) error {
 	registriesDir := fs.String("registries", "registries", "Directory containing registry definitions")
 	tier := fs.String("tier", "", "Filter by tier (self-hosted or managed)")
 	asJSON := fs.Bool("json", false, "Emit JSON array of registry IDs (for CI matrices)")
-	if err := fs.Parse(args); err != nil {
+	if err := fs.Parse(reorderFlags(args)); err != nil {
 		return err
 	}
 
@@ -141,7 +141,7 @@ func cmdList(args []string) error {
 func cmdValidate(args []string) error {
 	fs := flag.NewFlagSet("validate", flag.ContinueOnError)
 	registriesDir := fs.String("registries", "registries", "Directory containing registry definitions")
-	if err := fs.Parse(args); err != nil {
+	if err := fs.Parse(reorderFlags(args)); err != nil {
 		return err
 	}
 
@@ -151,4 +151,46 @@ func cmdValidate(args []string) error {
 	}
 	fmt.Printf("Validated %d registry definition(s).\n", len(regs))
 	return nil
+}
+
+// reorderFlags moves flag arguments before positional arguments so callers can
+// write either `runner run --out results zot` or `runner run zot --out results`.
+func reorderFlags(args []string) []string {
+	var flags, positional []string
+	for i := 0; i < len(args); i++ {
+		arg := args[i]
+		if arg == "--" {
+			positional = append(positional, args[i+1:]...)
+			break
+		}
+		if len(arg) > 1 && arg[0] == '-' {
+			flags = append(flags, arg)
+			// If it's a value flag without '=' (and not a known bool flag), consume next arg too.
+			if !containsEquals(arg) && !isBoolFlag(arg) && i+1 < len(args) {
+				i++
+				flags = append(flags, args[i])
+			}
+		} else {
+			positional = append(positional, arg)
+		}
+	}
+	return append(flags, positional...)
+}
+
+func containsEquals(s string) bool {
+	for i := 0; i < len(s); i++ {
+		if s[i] == '=' {
+			return true
+		}
+	}
+	return false
+}
+
+func isBoolFlag(arg string) bool {
+	switch arg {
+	case "-pull", "--pull", "-fail-on-test-failure", "--fail-on-test-failure", "-json", "--json":
+		return true
+	default:
+		return false
+	}
 }
