@@ -2,10 +2,15 @@ id: cairn-sqlite
 name: Cairn (SQLite)
 homepage: https://github.com/ohseeeye/cairn
 tier: self-hosted
-version: sqlite
-notes: ohseeeye/cairn backed by SQLite metadata and filesystem blob storage.
+version: latest
+notes: ohseeeye/cairn configured with SQLite metadata and filesystem blob storage.
 
 target:
-  image: ohseeeye/cairn:sqlite
+  image: ohseeeye/cairn:latest
   port: 5000
+  mounts:
+    - cairn.yaml:/etc/cairn/cairn.yaml:ro
+  args:
+    - -config
+    - /etc/cairn/cairn.yaml
   healthcheck: /v2/
