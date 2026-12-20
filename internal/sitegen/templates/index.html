@@ -27,6 +27,21 @@
     {{ template "tierTable" (dict "Title" "Self-Hosted / Open Source" "Items" .SelfHosted "Empty" "No self-hosted results yet.") }}
     {{ template "tierTable" (dict "Title" "Hosted / Commercial" "Items" .Managed "Empty" "No hosted registry results yet.") }}
 
+    <h2 class="section-title">Coming Soon</h2>
+    <div class="coming-soon">
+      <div class="coming-soon-row">
+        <span class="coming-soon-label">Self-Hosted</span>
+        <span class="coming-soon-list">Forgejo / Gitea &middot; Pulp Container &middot; Sonatype Nexus OSS &middot; Harbor</span>
+      </div>
+      <div class="coming-soon-row">
+        <span class="coming-soon-label">Hosted / Commercial</span>
+        <span class="coming-soon-list">AWS ECR &middot; Google Artifact Registry (GAR) &middot; Azure ACR &middot; GitLab.com &middot; DigitalOcean</span>
+      </div>
+      <p class="coming-soon-note">
+        Want to see another registry tested? <a href="https://github.com/ohseeeye/conformance/issues">Open an issue or PR</a>.
+      </p>
+    </div>
+
     <footer class="footer">
       <span>Maintained by <a href="https://github.com/ohseeeye">ohseeeye</a></span>
       <span>Click any registry for full API capabilities, test breakdown, and raw report.</span>

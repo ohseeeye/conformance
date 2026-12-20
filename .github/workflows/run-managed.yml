@@ -70,8 +70,38 @@ jobs:
           path: results/quay/
           if-no-files-found: ignore
 
+  ghcr:
+    if: inputs.registry == '' || inputs.registry == 'ghcr'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: managed-registries
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run conformance for ghcr
+        env:
+          GHCR_OWNER: ${{ vars.GHCR_OWNER || github.repository_owner }}
+          GHCR_USERNAME: ${{ secrets.GHCR_USERNAME || github.actor }}
+          GHCR_PASSWORD: ${{ secrets.GHCR_TOKEN || secrets.GITHUB_TOKEN }}
+        run: go run ./cmd/runner run --out results ghcr
+
+      - name: Upload result artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-ghcr
+          path: results/ghcr/
+          if-no-files-found: ignore
+
   commit-results:
-    needs: [dockerhub, quay]
+    needs: [dockerhub, quay, ghcr]
     if: always()
     runs-on: ubuntu-latest
     steps:

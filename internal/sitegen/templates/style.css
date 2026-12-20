@@ -427,6 +427,39 @@ pre.code {
   text-align: center;
 }
 
+.coming-soon {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  background: var(--bg-subtle);
+  font-size: 13px;
+}
+
+.coming-soon-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 6px;
+}
+
+.coming-soon-label {
+  font-weight: 600;
+  min-width: 150px;
+  color: var(--text);
+}
+
+.coming-soon-list {
+  color: var(--text-muted);
+}
+
+.coming-soon-note {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
 .footer {
   margin-top: 40px;
   padding-top: 16px;

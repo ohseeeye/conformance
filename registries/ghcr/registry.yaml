@@ -2,12 +2,12 @@ id: ghcr
 name: GitHub Container Registry
 homepage: https://ghcr.io
 tier: managed
-notes: Tested against ephemeral repositories under the configured GHCR owner.
+notes: Tested against dedicated conformance repositories on GHCR under the ohseeeye namespace.
 
 target:
   registry: ghcr.io
   tls: enabled
-  repo1: ${GHCR_OWNER}/conformance-{run_id}-repo1
-  repo2: ${GHCR_OWNER}/conformance-{run_id}-repo2
+  repo1: ${GHCR_OWNER}/conformance-repo1
+  repo2: ${GHCR_OWNER}/conformance-repo2
   username_env: GHCR_USERNAME
   password_env: GHCR_PASSWORD
