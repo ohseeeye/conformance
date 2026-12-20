@@ -1,6 +1,8 @@
 version: 0.1
 log:
   level: warn
+database:
+  enabled: false
 storage:
   filesystem:
     rootdirectory: /tmp/registry
