@@ -78,7 +78,7 @@ apis:
   Ping: Pass
   Referrers: Pass
   Tag delete: Pass
-  Tag delete atomic: FAIL
+  Tag delete atomic: Pass
   Tag listing: FAIL
 data:
   Artifact: FAIL
