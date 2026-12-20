@@ -1,8 +1,8 @@
 config:
-  registry: target-olareg-dnoxwh2lrbh8:5000
+  registry: target-olareg-dnp7mdohz2tb:5000
   tls: disabled
-  repo1: conformance/olareg/dnoxwh2lrbh8/repo1
-  repo2: conformance/olareg/dnoxwh2lrbh8/repo2
+  repo1: conformance/olareg/dnp7mdohz2tb/repo1
+  repo2: conformance/olareg/dnp7mdohz2tb/repo2
   username: ""
   password: ""
   cacheAuth: true

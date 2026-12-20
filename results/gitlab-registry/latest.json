@@ -1,0 +1,51 @@
+{
+  "registry": {
+    "id": "gitlab-registry",
+    "name": "GitLab Container Registry",
+    "homepage": "https://gitlab.com/gitlab-org/container-registry",
+    "tier": "self-hosted",
+    "version": "master",
+    "image": "registry.gitlab.com/gitlab-org/build/cng/gitlab-container-registry:master",
+    "image_digest": "sha256:57bb9811f44569d4925ce99a7757c37a0eb00df1a5644c8227fbff7dd51a9faf",
+    "notes": "Standalone GitLab Container Registry (filesystem mode, delete enabled)."
+  },
+  "spec": {
+    "version": "",
+    "commit": ""
+  },
+  "run": {
+    "timestamp": "2026-12-20T02:38:12.16054671Z",
+    "duration_seconds": 65.266311085,
+    "status": "error",
+    "error_message": "healthcheck failed: timed out waiting for http://127.0.0.1:32768/v2/: Get \"http://127.0.0.1:32768/v2/\": dial tcp 127.0.0.1:32768: connect: connection refused\ncontainer logs:\nError response from daemon: No such container: e226ed8af9672419714f8e41e4ade1c74609f27d0342615f0168a77f959cdf4c\n",
+    "tls": "disabled",
+    "has_html_report": false,
+    "has_raw_yaml": false
+  },
+  "summary": {
+    "apis": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "data": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "tests": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "total": 0,
+      "pass_rate": 0
+    }
+  },
+  "apis": null,
+  "data": null,
+  "groups": null
+}

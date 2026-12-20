@@ -1,8 +1,8 @@
 config:
-  registry: target-cairn-sqlite-dnoynwxg3aed:5000
+  registry: target-cairn-sqlite-dnp7mefltddq:5000
   tls: disabled
-  repo1: conformance/cairn-sqlite/dnoynwxg3aed/repo1
-  repo2: conformance/cairn-sqlite/dnoynwxg3aed/repo2
+  repo1: conformance/cairn-sqlite/dnp7mefltddq/repo1
+  repo2: conformance/cairn-sqlite/dnp7mefltddq/repo2
   username: ""
   password: ""
   cacheAuth: true
