@@ -3,8 +3,9 @@ log:
   level: warn
 storage:
   filesystem:
-    rootdirectory: /var/lib/registry
+    rootdirectory: /tmp/registry
   delete:
     enabled: true
 http:
   addr: :5000
+  secret: conformance-test-secret

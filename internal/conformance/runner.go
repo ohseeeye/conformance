@@ -331,7 +331,7 @@ func resolveRepos(reg *config.Registry, runID string) (string, string, error) {
 
 func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, containerName string, logw io.Writer) (containerID string, hostPort int, err error) {
 	args := []string{
-		"run", "-d", "--rm",
+		"run", "-d",
 		"--name", containerName,
 		"--network", networkName,
 		"-p", fmt.Sprintf("127.0.0.1:0:%d", reg.Target.Port),
