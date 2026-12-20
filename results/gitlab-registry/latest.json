@@ -14,10 +14,10 @@
     "commit": ""
   },
   "run": {
-    "timestamp": "2026-12-20T02:38:12.16054671Z",
-    "duration_seconds": 65.266311085,
+    "timestamp": "2026-12-20T02:46:11.744706755Z",
+    "duration_seconds": 64.891505127,
     "status": "error",
-    "error_message": "healthcheck failed: timed out waiting for http://127.0.0.1:32768/v2/: Get \"http://127.0.0.1:32768/v2/\": dial tcp 127.0.0.1:32768: connect: connection refused\ncontainer logs:\nError response from daemon: No such container: e226ed8af9672419714f8e41e4ade1c74609f27d0342615f0168a77f959cdf4c\n",
+    "error_message": "healthcheck failed: timed out waiting for http://127.0.0.1:32768/v2/: Get \"http://127.0.0.1:32768/v2/\": dial tcp 127.0.0.1:32768: connect: connection refused\ncontainer logs:\nBegin parsing .tpl templates from /etc\nCopying other config files found in /etc to /etc/docker/registry\n{\"go_version\":\"go1.27.5\",\"instance_id\":\"85165377-1d65-4593-8c2c-e94ed69886df\",\"level\":\"warning\",\"msg\":\"rate-limiter is disabled\",\"time\":\"2026-12-20T02:46:16.523Z\",\"version\":\"v4.43.0-gitlab\"}\n{\"database\":\"\",\"duration_ms\":0,\"err\":\"failed to connect to `user=git database=`: /tmp/.s.PGSQL.5432 (/tmp): dial error: dial unix /tmp/.s.PGSQL.5432: connect: no such file or directory\",\"go_version\":\"go1.27.5\",\"host\":\"/tmp\",\"instance_id\":\"85165377-1d65-4593-8c2c-e94ed69886df\",\"level\":\"error\",\"msg\":\"Connect\",\"port\":5432,\"time\":\"2026-12-20T02:46:16.524Z\",\"version\":\"v4.43.0-gitlab\"}\ncreating new registry instance: configuring application: failed to initialize database connections: failed to open primary database connection: verification failed: failed to connect to `user=git database=`: /tmp/.s.PGSQL.5432 (/tmp): dial error: dial unix /tmp/.s.PGSQL.5432: connect: no such file or directory\n",
     "tls": "disabled",
     "has_html_report": false,
     "has_raw_yaml": false

@@ -1,8 +1,8 @@
 config:
-  registry: target-crane-dnp7mgxzxuai:5000
+  registry: target-crane-dnp7sg8ztoq2:5000
   tls: disabled
-  repo1: conformance/crane/dnp7mgxzxuai/repo1
-  repo2: conformance/crane/dnp7mgxzxuai/repo2
+  repo1: conformance/crane/dnp7sg8ztoq2/repo1
+  repo2: conformance/crane/dnp7sg8ztoq2/repo2
   username: ""
   password: ""
   cacheAuth: true

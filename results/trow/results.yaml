@@ -1,8 +1,8 @@
 config:
-  registry: target-trow-dnp7mel25l4f:8000
+  registry: target-trow-dnp7sdvf5c49:8000
   tls: disabled
-  repo1: conformance/trow/dnp7mel25l4f/repo1
-  repo2: conformance/trow/dnp7mel25l4f/repo2
+  repo1: conformance/trow/dnp7sdvf5c49/repo1
+  repo2: conformance/trow/dnp7sdvf5c49/repo2
   username: ""
   password: ""
   cacheAuth: true
