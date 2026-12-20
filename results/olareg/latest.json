@@ -14,8 +14,8 @@
     "commit": "967efdc079b91785ad18c77cc4f8991a47feefbf"
   },
   "run": {
-    "timestamp": "2026-12-20T02:46:10.509524394Z",
-    "duration_seconds": 0.859345,
+    "timestamp": "2026-12-20T11:41:29.277985443Z",
+    "duration_seconds": 0.63528,
     "status": "pass",
     "tls": "disabled",
     "has_html_report": true,
@@ -267,7 +267,7 @@
         {
           "name": "ping",
           "status": "passed",
-          "duration_seconds": 0.003871
+          "duration_seconds": 0.004257
         }
       ]
     },
@@ -281,12 +281,12 @@
         {
           "name": "tag list",
           "status": "passed",
-          "duration_seconds": 0.000855
+          "duration_seconds": 0.00035
         },
         {
           "name": "referrers",
           "status": "passed",
-          "duration_seconds": 0.000595
+          "duration_seconds": 0.000455
         }
       ]
     },
@@ -300,230 +300,230 @@
         {
           "name": "get-missing",
           "status": "passed",
-          "duration_seconds": 0.000408
+          "duration_seconds": 0.000202
         },
         {
           "name": "post only/blob-post-only",
           "status": "passed",
-          "duration_seconds": 0.00131
+          "duration_seconds": 0.000792
         },
         {
           "name": "post only/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000285
+          "duration_seconds": 0.000222
         },
         {
           "name": "post only/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000292
+          "duration_seconds": 0.00019
         },
         {
           "name": "post only/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000244,
+          "duration_seconds": 0.000148,
           "message": "registry returned status 405"
         },
         {
           "name": "post+put/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.00106
+          "duration_seconds": 0.000772
         },
         {
           "name": "post+put/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000168
         },
         {
           "name": "post+put/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000183
         },
         {
           "name": "post+put/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000197,
+          "duration_seconds": 0.000189,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked single/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001074
+          "duration_seconds": 0.000915
         },
         {
           "name": "chunked single/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000226
+          "duration_seconds": 0.00018
         },
         {
           "name": "chunked single/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000263
+          "duration_seconds": 0.000186
         },
         {
           "name": "chunked single/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000231,
+          "duration_seconds": 0.000149,
           "message": "registry returned status 405"
         },
         {
           "name": "stream/blob-patch-stream",
           "status": "passed",
-          "duration_seconds": 0.001166
+          "duration_seconds": 0.000842
         },
         {
           "name": "stream/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000239
+          "duration_seconds": 0.000179
         },
         {
           "name": "stream/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000235
+          "duration_seconds": 0.000192
         },
         {
           "name": "stream/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000201,
+          "duration_seconds": 0.000158,
           "message": "registry returned status 405"
         },
         {
           "name": "mount/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001116
+          "duration_seconds": 0.000837
         },
         {
           "name": "mount/blob-mount",
           "status": "passed",
-          "duration_seconds": 0.000676
+          "duration_seconds": 0.000468
         },
         {
           "name": "mount/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000213
+          "duration_seconds": 0.000172
         },
         {
           "name": "mount/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000231
+          "duration_seconds": 0.000163
         },
         {
           "name": "mount/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000219,
+          "duration_seconds": 0.000158,
           "message": "registry returned status 405"
         },
         {
           "name": "mount/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000254,
+          "duration_seconds": 0.0002,
           "message": "registry returned status 405"
         },
         {
           "name": "mount anonymous/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000874
+          "duration_seconds": 0.000592
         },
         {
           "name": "mount anonymous/blob-mount-anonymous",
           "status": "skipped",
-          "duration_seconds": 0.000901,
+          "duration_seconds": 0.00071,
           "message": "registry returned status 202, fell back to blob POST+PUT"
         },
         {
           "name": "mount anonymous/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000207,
+          "duration_seconds": 0.000165,
           "message": "registry returned status 405"
         },
         {
           "name": "mount anonymous/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000206,
+          "duration_seconds": 0.000198,
           "message": "registry returned status 405"
         },
         {
           "name": "mount missing/blob-mount",
           "status": "passed",
-          "duration_seconds": 0.000949
+          "duration_seconds": 0.000687
         },
         {
           "name": "mount missing/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000214
+          "duration_seconds": 0.000172
         },
         {
           "name": "mount missing/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.00018
         },
         {
           "name": "mount missing/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000194,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         },
         {
           "name": "post cancel/blob-post-cancel",
           "status": "passed",
-          "duration_seconds": 0.000474
+          "duration_seconds": 0.000351
         },
         {
           "name": "post cancel/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000235,
+          "duration_seconds": 0.000147,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked multi/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001646
+          "duration_seconds": 0.001285
         },
         {
           "name": "chunked multi/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000185
         },
         {
           "name": "chunked multi/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000276
+          "duration_seconds": 0.000213
         },
         {
           "name": "chunked multi/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000197,
+          "duration_seconds": 0.000182,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked multi and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001386
+          "duration_seconds": 0.001191
         },
         {
           "name": "chunked multi and put chunk/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000248
+          "duration_seconds": 0.000182
         },
         {
           "name": "chunked multi and put chunk/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000253
+          "duration_seconds": 0.000226
         },
         {
           "name": "chunked multi and put chunk/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000211,
+          "duration_seconds": 0.000201,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked out-of-order/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.002998
+          "duration_seconds": 0.002406
         },
         {
           "name": "chunked out-of-order/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000197
+          "duration_seconds": 0.00024
         },
         {
           "name": "chunked out-of-order/blob-get",
@@ -533,137 +533,137 @@
         {
           "name": "chunked out-of-order/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000241,
+          "duration_seconds": 0.000181,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked out-of-order and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.002621
+          "duration_seconds": 0.00231
         },
         {
           "name": "chunked out-of-order and put chunk/blob-head",
           "status": "passed",
-          "duration_seconds": 0.00024
+          "duration_seconds": 0.000191
         },
         {
           "name": "chunked out-of-order and put chunk/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000242
+          "duration_seconds": 0.000176
         },
         {
           "name": "chunked out-of-order and put chunk/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000164,
+          "duration_seconds": 0.000183,
           "message": "registry returned status 405"
         },
         {
           "name": "range requests/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000858
+          "duration_seconds": 0.000705
         },
         {
           "name": "range requests/range 500-1499",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000225
         },
         {
           "name": "range requests/range 500-",
           "status": "passed",
-          "duration_seconds": 0.000268
+          "duration_seconds": 0.000198
         },
         {
           "name": "range requests/range -500",
           "status": "passed",
-          "duration_seconds": 0.000226
+          "duration_seconds": 0.000212
         },
         {
           "name": "range requests/range 2000-5000",
           "status": "passed",
-          "duration_seconds": 0.000218
+          "duration_seconds": 0.000222
         },
         {
           "name": "range requests/range 500-0",
           "status": "passed",
-          "duration_seconds": 0.000215
+          "duration_seconds": 0.000184
         },
         {
           "name": "range requests/range 5000-10000",
           "status": "passed",
-          "duration_seconds": 0.000241
+          "duration_seconds": 0.000186
         },
         {
           "name": "range requests/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000214,
+          "duration_seconds": 0.000184,
           "message": "registry returned status 405"
         },
         {
           "name": "empty/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000738
+          "duration_seconds": 0.000632
         },
         {
           "name": "empty/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000241
+          "duration_seconds": 0.000192
         },
         {
           "name": "empty/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000196
+          "duration_seconds": 0.000192
         },
         {
           "name": "empty/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000225,
+          "duration_seconds": 0.000167,
           "message": "registry returned status 405"
         },
         {
           "name": "emptyJSON/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001568
+          "duration_seconds": 0.000653
         },
         {
           "name": "emptyJSON/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000361
+          "duration_seconds": 0.000192
         },
         {
           "name": "emptyJSON/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000282
+          "duration_seconds": 0.000262
         },
         {
           "name": "emptyJSON/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000238,
+          "duration_seconds": 0.00024,
           "message": "registry returned status 405"
         },
         {
           "name": "bad digest post only/blob-post-only",
           "status": "passed",
-          "duration_seconds": 0.00041
+          "duration_seconds": 0.000352
         },
         {
           "name": "bad digest post+put/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000754
+          "duration_seconds": 0.000619
         },
         {
           "name": "bad digest chunked/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001507
+          "duration_seconds": 0.001211
         },
         {
           "name": "bad digest chunked and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001473
+          "duration_seconds": 0.001205
         },
         {
           "name": "bad digest stream/blob-patch-stream",
           "status": "passed",
-          "duration_seconds": 0.000901
+          "duration_seconds": 0.000731
         }
       ]
     },
@@ -677,172 +677,172 @@
         {
           "name": "get-missing",
           "status": "passed",
-          "duration_seconds": 0.000257
+          "duration_seconds": 0.000216
         },
         {
           "name": "post only/blob-post-only",
           "status": "passed",
-          "duration_seconds": 0.00077
+          "duration_seconds": 0.001145
         },
         {
           "name": "post only/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000283
+          "duration_seconds": 0.000224
         },
         {
           "name": "post only/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000254
+          "duration_seconds": 0.000286
         },
         {
           "name": "post only/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000216,
+          "duration_seconds": 0.000231,
           "message": "registry returned status 405"
         },
         {
           "name": "post+put/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000952
+          "duration_seconds": 0.000614
         },
         {
           "name": "post+put/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000249
+          "duration_seconds": 0.000192
         },
         {
           "name": "post+put/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000246
+          "duration_seconds": 0.000218
         },
         {
           "name": "post+put/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000215,
+          "duration_seconds": 0.000193,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked single/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001144
+          "duration_seconds": 0.000961
         },
         {
           "name": "chunked single/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000496
+          "duration_seconds": 0.000187
         },
         {
           "name": "chunked single/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000745
+          "duration_seconds": 0.000256
         },
         {
           "name": "chunked single/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000252,
+          "duration_seconds": 0.000185,
           "message": "registry returned status 405"
         },
         {
           "name": "stream/blob-patch-stream",
           "status": "passed",
-          "duration_seconds": 0.001174
+          "duration_seconds": 0.000939
         },
         {
           "name": "stream/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000246
+          "duration_seconds": 0.000192
         },
         {
           "name": "stream/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000348
+          "duration_seconds": 0.000204
         },
         {
           "name": "stream/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000239,
+          "duration_seconds": 0.000185,
           "message": "registry returned status 405"
         },
         {
           "name": "mount/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001044
+          "duration_seconds": 0.000737
         },
         {
           "name": "mount/blob-mount",
           "status": "passed",
-          "duration_seconds": 0.000683
+          "duration_seconds": 0.000536
         },
         {
           "name": "mount/blob-head",
           "status": "passed",
-          "duration_seconds": 0.00026
+          "duration_seconds": 0.000212
         },
         {
           "name": "mount/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000229
         },
         {
           "name": "mount/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000247,
+          "duration_seconds": 0.000195,
           "message": "registry returned status 405"
         },
         {
           "name": "mount/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000257,
+          "duration_seconds": 0.000164,
           "message": "registry returned status 405"
         },
         {
           "name": "mount anonymous/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000885
+          "duration_seconds": 0.000729
         },
         {
           "name": "mount anonymous/blob-mount-anonymous",
           "status": "skipped",
-          "duration_seconds": 0.00096,
+          "duration_seconds": 0.000681,
           "message": "registry returned status 202, fell back to blob POST+PUT"
         },
         {
           "name": "mount anonymous/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000223,
+          "duration_seconds": 0.000186,
           "message": "registry returned status 405"
         },
         {
           "name": "mount anonymous/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000233,
+          "duration_seconds": 0.000156,
           "message": "registry returned status 405"
         },
         {
           "name": "mount missing/blob-mount",
           "status": "passed",
-          "duration_seconds": 0.000951
+          "duration_seconds": 0.000731
         },
         {
           "name": "mount missing/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000216
+          "duration_seconds": 0.000221
         },
         {
           "name": "mount missing/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000244
+          "duration_seconds": 0.000191
         },
         {
           "name": "mount missing/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000264,
+          "duration_seconds": 0.000196,
           "message": "registry returned status 405"
         },
         {
           "name": "post cancel/blob-post-cancel",
           "status": "passed",
-          "duration_seconds": 0.000491
+          "duration_seconds": 0.000337
         },
         {
           "name": "post cancel/blob-delete",
@@ -853,194 +853,194 @@
         {
           "name": "chunked multi/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001732
+          "duration_seconds": 0.001267
         },
         {
           "name": "chunked multi/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000242
+          "duration_seconds": 0.00019
         },
         {
           "name": "chunked multi/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000277
+          "duration_seconds": 0.000186
         },
         {
           "name": "chunked multi/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000224,
+          "duration_seconds": 0.000179,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked multi and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001425
+          "duration_seconds": 0.001207
         },
         {
           "name": "chunked multi and put chunk/blob-head",
           "status": "passed",
-          "duration_seconds": 0.00022
+          "duration_seconds": 0.000235
         },
         {
           "name": "chunked multi and put chunk/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000267
+          "duration_seconds": 0.000282
         },
         {
           "name": "chunked multi and put chunk/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000207,
+          "duration_seconds": 0.00029,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked out-of-order/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.003452
+          "duration_seconds": 0.002904
         },
         {
           "name": "chunked out-of-order/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000543
+          "duration_seconds": 0.000215
         },
         {
           "name": "chunked out-of-order/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000322
+          "duration_seconds": 0.000215
         },
         {
           "name": "chunked out-of-order/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000223,
+          "duration_seconds": 0.000177,
           "message": "registry returned status 405"
         },
         {
           "name": "chunked out-of-order and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.003368
+          "duration_seconds": 0.002336
         },
         {
           "name": "chunked out-of-order and put chunk/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000309
+          "duration_seconds": 0.000201
         },
         {
           "name": "chunked out-of-order and put chunk/blob-get",
           "status": "passed",
-          "duration_seconds": 0.0003
+          "duration_seconds": 0.000221
         },
         {
           "name": "chunked out-of-order and put chunk/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000273,
+          "duration_seconds": 0.000193,
           "message": "registry returned status 405"
         },
         {
           "name": "range requests/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001047
+          "duration_seconds": 0.000721
         },
         {
           "name": "range requests/range 500-1499",
           "status": "passed",
-          "duration_seconds": 0.000321
+          "duration_seconds": 0.000259
         },
         {
           "name": "range requests/range 500-",
           "status": "passed",
-          "duration_seconds": 0.000296
+          "duration_seconds": 0.000246
         },
         {
           "name": "range requests/range -500",
           "status": "passed",
-          "duration_seconds": 0.0003
+          "duration_seconds": 0.000223
         },
         {
           "name": "range requests/range 2000-5000",
           "status": "passed",
-          "duration_seconds": 0.000276
+          "duration_seconds": 0.000221
         },
         {
           "name": "range requests/range 500-0",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000192
         },
         {
           "name": "range requests/range 5000-10000",
           "status": "passed",
-          "duration_seconds": 0.000333
+          "duration_seconds": 0.000216
         },
         {
           "name": "range requests/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00023,
+          "duration_seconds": 0.000172,
           "message": "registry returned status 405"
         },
         {
           "name": "empty/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000957
+          "duration_seconds": 0.000672
         },
         {
           "name": "empty/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000254
+          "duration_seconds": 0.000195
         },
         {
           "name": "empty/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000271
+          "duration_seconds": 0.000203
         },
         {
           "name": "empty/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000248,
+          "duration_seconds": 0.000183,
           "message": "registry returned status 405"
         },
         {
           "name": "emptyJSON/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000952
+          "duration_seconds": 0.00066
         },
         {
           "name": "emptyJSON/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000261
+          "duration_seconds": 0.000201
         },
         {
           "name": "emptyJSON/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000243
+          "duration_seconds": 0.000233
         },
         {
           "name": "emptyJSON/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000222,
+          "duration_seconds": 0.000195,
           "message": "registry returned status 405"
         },
         {
           "name": "bad digest post only/blob-post-only",
           "status": "passed",
-          "duration_seconds": 0.000453
+          "duration_seconds": 0.000349
         },
         {
           "name": "bad digest post+put/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000693
+          "duration_seconds": 0.000548
         },
         {
           "name": "bad digest chunked/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001622
+          "duration_seconds": 0.001238
         },
         {
           "name": "bad digest chunked and put chunk/blob-patch-chunked",
           "status": "passed",
-          "duration_seconds": 0.001509
+          "duration_seconds": 0.001206
         },
         {
           "name": "bad digest stream/blob-patch-stream",
           "status": "passed",
-          "duration_seconds": 0.000995
+          "duration_seconds": 0.000761
         }
       ]
     },
@@ -1054,109 +1054,109 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000954
+          "duration_seconds": 0.000727
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000971
+          "duration_seconds": 0.000645
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000887
+          "duration_seconds": 0.000701
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001162
+          "duration_seconds": 0.000835
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001088
+          "duration_seconds": 0.000766
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000243
+          "duration_seconds": 0.000213
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000236
+          "duration_seconds": 0.000239
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000209
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000226
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000215
+          "duration_seconds": 0.00019
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000218
+          "duration_seconds": 0.000158
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000406
+          "duration_seconds": 0.000257
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00039
+          "duration_seconds": 0.000276
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000245
+          "duration_seconds": 0.000207
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000253
+          "duration_seconds": 0.000184
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000288
+          "duration_seconds": 0.000189
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000819
+          "duration_seconds": 0.000497
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000819
+          "duration_seconds": 0.000484
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000266,
+          "duration_seconds": 0.000168,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000267,
+          "duration_seconds": 0.000161,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000234,
+          "duration_seconds": 0.000169,
           "message": "registry returned status 405"
         }
       ]
@@ -1171,109 +1171,109 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001032
+          "duration_seconds": 0.000682
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000931
+          "duration_seconds": 0.000736
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.00102
+          "duration_seconds": 0.000844
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001202
+          "duration_seconds": 0.000775
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001474
+          "duration_seconds": 0.000665
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000248
+          "duration_seconds": 0.000193
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000255
+          "duration_seconds": 0.000235
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000271
+          "duration_seconds": 0.000241
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000257
+          "duration_seconds": 0.000187
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000237
+          "duration_seconds": 0.00018
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000228
+          "duration_seconds": 0.000154
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000333
+          "duration_seconds": 0.000256
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000336
+          "duration_seconds": 0.000234
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.00026
+          "duration_seconds": 0.000187
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000293
+          "duration_seconds": 0.000192
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000217
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000798
+          "duration_seconds": 0.000448
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000782
+          "duration_seconds": 0.000825
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000229,
+          "duration_seconds": 0.00023,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000241,
+          "duration_seconds": 0.000198,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00024,
+          "duration_seconds": 0.000187,
           "message": "registry returned status 405"
         }
       ]
@@ -1288,109 +1288,109 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000884
+          "duration_seconds": 0.000718
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000837
+          "duration_seconds": 0.000722
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001172
+          "duration_seconds": 0.000841
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.115033
+          "duration_seconds": 0.096282
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.088929
+          "duration_seconds": 0.072135
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000721
+          "duration_seconds": 0.000406
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.022949
+          "duration_seconds": 0.015767
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.021704
+          "duration_seconds": 0.015106
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000321
+          "duration_seconds": 0.000178
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000265
+          "duration_seconds": 0.000248
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000251
+          "duration_seconds": 0.000234
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.036295
+          "duration_seconds": 0.028332
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.029788
+          "duration_seconds": 0.027821
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000627
+          "duration_seconds": 0.000368
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000358
+          "duration_seconds": 0.000523
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000322
+          "duration_seconds": 0.000295
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.023443
+          "duration_seconds": 0.019923
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.023731
+          "duration_seconds": 0.018606
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000619,
+          "duration_seconds": 0.000233,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00036,
+          "duration_seconds": 0.000174,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000286,
+          "duration_seconds": 0.000166,
           "message": "registry returned status 405"
         }
       ]
@@ -1405,212 +1405,212 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001196
+          "duration_seconds": 0.000994
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001058
+          "duration_seconds": 0.000699
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001043
+          "duration_seconds": 0.000641
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001231
+          "duration_seconds": 0.000746
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001544
+          "duration_seconds": 0.000647
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001249
+          "duration_seconds": 0.000678
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001635
+          "duration_seconds": 0.000729
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001696
+          "duration_seconds": 0.000682
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001482
+          "duration_seconds": 0.000806
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001457
+          "duration_seconds": 0.00067
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000287
+          "duration_seconds": 0.00021
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000386
+          "duration_seconds": 0.00021
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000391
+          "duration_seconds": 0.000229
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000464
+          "duration_seconds": 0.000193
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000385
+          "duration_seconds": 0.000178
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000329
+          "duration_seconds": 0.000156
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000375
+          "duration_seconds": 0.000182
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000376
+          "duration_seconds": 0.000178
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.0004
+          "duration_seconds": 0.00016
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000365
+          "duration_seconds": 0.00018
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000344
+          "duration_seconds": 0.000162
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000404
+          "duration_seconds": 0.000262
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.0005
+          "duration_seconds": 0.000253
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000677
+          "duration_seconds": 0.000254
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000479
+          "duration_seconds": 0.000256
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000486
+          "duration_seconds": 0.000205
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000408
+          "duration_seconds": 0.000229
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000504
+          "duration_seconds": 0.000196
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000423
+          "duration_seconds": 0.000211
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000373
+          "duration_seconds": 0.000222
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000335
+          "duration_seconds": 0.000212
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.001022
+          "duration_seconds": 0.000443
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000892
+          "duration_seconds": 0.000405
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000737
+          "duration_seconds": 0.000337
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000697
+          "duration_seconds": 0.000364
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00027,
+          "duration_seconds": 0.000175,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000323,
+          "duration_seconds": 0.000171,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00033,
+          "duration_seconds": 0.000186,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000313,
+          "duration_seconds": 0.000182,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000347,
+          "duration_seconds": 0.000166,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000331,
+          "duration_seconds": 0.000153,
           "message": "registry returned status 405"
         }
       ]
@@ -1625,376 +1625,376 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001429
+          "duration_seconds": 0.000673
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001249
+          "duration_seconds": 0.000651
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001385
+          "duration_seconds": 0.000676
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000862
+          "duration_seconds": 0.000687
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001027
+          "duration_seconds": 0.000628
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000918
+          "duration_seconds": 0.000695
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000935
+          "duration_seconds": 0.000772
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000967
+          "duration_seconds": 0.000705
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000884
+          "duration_seconds": 0.000651
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000867
+          "duration_seconds": 0.000796
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001242
+          "duration_seconds": 0.000776
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.005021
+          "duration_seconds": 0.000803
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001162
+          "duration_seconds": 0.000745
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001405
+          "duration_seconds": 0.00074
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001091
+          "duration_seconds": 0.000791
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.006135
+          "duration_seconds": 0.000731
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001066
+          "duration_seconds": 0.000754
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000956
+          "duration_seconds": 0.000728
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000281
+          "duration_seconds": 0.000202
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000287
+          "duration_seconds": 0.000222
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000282
+          "duration_seconds": 0.000224
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00026
+          "duration_seconds": 0.000222
         },
         {
           "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000288
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000264
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.00025
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000274
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000275
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000265
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000223
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000258
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000225
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000286
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000259
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000245
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000227
-        },
-        {
-          "name": "head/blob-head",
           "status": "passed",
           "duration_seconds": 0.000218
         },
         {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000185
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000192
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000219
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.00021
+        },
+        {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000173
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000178
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000184
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000159
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000176
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000171
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000155
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000161
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.00016
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000148
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000309
+          "duration_seconds": 0.000252
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000343
+          "duration_seconds": 0.000243
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000342
+          "duration_seconds": 0.000265
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000343
+          "duration_seconds": 0.000244
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000318
+          "duration_seconds": 0.000327
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000362
+          "duration_seconds": 0.000273
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000325
+          "duration_seconds": 0.000261
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00029
+          "duration_seconds": 0.000239
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000267
+          "duration_seconds": 0.00021
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000225
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000292
+          "duration_seconds": 0.000181
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000271
+          "duration_seconds": 0.000235
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000279
+          "duration_seconds": 0.000216
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000268
+          "duration_seconds": 0.000189
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000263
+          "duration_seconds": 0.000203
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000241
+          "duration_seconds": 0.000202
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000241
+          "duration_seconds": 0.00019
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000213
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000802
+          "duration_seconds": 0.000443
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000815
+          "duration_seconds": 0.000543
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000485
+          "duration_seconds": 0.000378
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000435
+          "duration_seconds": 0.000329
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000427
+          "duration_seconds": 0.000347
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000515
+          "duration_seconds": 0.000326
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.00052
+          "duration_seconds": 0.00036
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000433
+          "duration_seconds": 0.000318
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000268,
+          "duration_seconds": 0.000174,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000203,
+          "duration_seconds": 0.000163,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000249,
+          "duration_seconds": 0.000184,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000211,
+          "duration_seconds": 0.000143,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000203,
+          "duration_seconds": 0.000182,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000204,
+          "duration_seconds": 0.000158,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000257,
+          "duration_seconds": 0.000164,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000246,
+          "duration_seconds": 0.000166,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00022,
+          "duration_seconds": 0.000154,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000216,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         }
       ]
@@ -2009,47 +2009,47 @@
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001106
+          "duration_seconds": 0.000689
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000893
+          "duration_seconds": 0.000607
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000269
+          "duration_seconds": 0.00019
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.00029
+          "duration_seconds": 0.000192
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000251
+          "duration_seconds": 0.000248
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000294
+          "duration_seconds": 0.000232
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000303
+          "duration_seconds": 0.000238
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000779
+          "duration_seconds": 0.000491
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.00077
+          "duration_seconds": 0.000496
         }
       ]
     },
@@ -2063,88 +2063,88 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001039
+          "duration_seconds": 0.000676
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001015
+          "duration_seconds": 0.000779
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001217
+          "duration_seconds": 0.000805
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001072
+          "duration_seconds": 0.000638
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000238
+          "duration_seconds": 0.000207
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.0003
+          "duration_seconds": 0.000213
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000249
+          "duration_seconds": 0.000219
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000254
+          "duration_seconds": 0.000152
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000247
+          "duration_seconds": 0.000225
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.00032
+          "duration_seconds": 0.00025
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000334
+          "duration_seconds": 0.000278
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000313
+          "duration_seconds": 0.000208
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000258
+          "duration_seconds": 0.0002
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000773
+          "duration_seconds": 0.000473
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000808
+          "duration_seconds": 0.000471
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000259,
+          "duration_seconds": 0.000179,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000266,
+          "duration_seconds": 0.000194,
           "message": "registry returned status 405"
         }
       ]
@@ -2159,149 +2159,149 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000922
+          "duration_seconds": 0.00074
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000962
+          "duration_seconds": 0.00076
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001249
+          "duration_seconds": 0.000725
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001229
+          "duration_seconds": 0.000729
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001121
+          "duration_seconds": 0.000739
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001201
+          "duration_seconds": 0.000707
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001059
+          "duration_seconds": 0.000643
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000236
+          "duration_seconds": 0.000222
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000281
+          "duration_seconds": 0.000221
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000266
+          "duration_seconds": 0.000235
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000348
+          "duration_seconds": 0.000217
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000294
+          "duration_seconds": 0.000191
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000265
+          "duration_seconds": 0.000192
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000247
+          "duration_seconds": 0.000147
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000185
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000384
+          "duration_seconds": 0.000285
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000366
+          "duration_seconds": 0.000248
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000323
+          "duration_seconds": 0.000235
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000372
+          "duration_seconds": 0.000272
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000319
+          "duration_seconds": 0.000223
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000279
+          "duration_seconds": 0.000202
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000327
+          "duration_seconds": 0.000218
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000842
+          "duration_seconds": 0.000447
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000751
+          "duration_seconds": 0.000477
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000456
+          "duration_seconds": 0.000403
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000465
+          "duration_seconds": 0.000346
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000234,
+          "duration_seconds": 0.000181,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000215,
+          "duration_seconds": 0.000152,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000221,
+          "duration_seconds": 0.000188,
           "message": "registry returned status 405"
         }
       ]
@@ -2316,67 +2316,67 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001124
+          "duration_seconds": 0.000716
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001108
+          "duration_seconds": 0.000706
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000977
+          "duration_seconds": 0.001032
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000258
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.0003
+          "duration_seconds": 0.000238
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000317
+          "duration_seconds": 0.000297
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000245
+          "duration_seconds": 0.000195
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000302
+          "duration_seconds": 0.000265
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000405
+          "duration_seconds": 0.000284
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000207
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000893
+          "duration_seconds": 0.000434
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000974
+          "duration_seconds": 0.000495
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00027,
+          "duration_seconds": 0.000196,
           "message": "registry returned status 405"
         }
       ]
@@ -2391,319 +2391,319 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001069
+          "duration_seconds": 0.000679
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001188
+          "duration_seconds": 0.000676
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000901
+          "duration_seconds": 0.000698
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000931
+          "duration_seconds": 0.000738
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000931
+          "duration_seconds": 0.000772
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000947
+          "duration_seconds": 0.000694
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001092
+          "duration_seconds": 0.000693
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001244
+          "duration_seconds": 0.000872
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001528
+          "duration_seconds": 0.00086
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001601
+          "duration_seconds": 0.000843
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001642
+          "duration_seconds": 0.001025
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001586
+          "duration_seconds": 0.00104
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001002
+          "duration_seconds": 0.000836
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001357
+          "duration_seconds": 0.00087
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001473
+          "duration_seconds": 0.000703
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000525
+          "duration_seconds": 0.000369
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000434
+          "duration_seconds": 0.000194
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000577
+          "duration_seconds": 0.000216
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000486
+          "duration_seconds": 0.00024
         },
         {
           "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000361
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000351
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000275
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000256
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000254
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000233
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000229
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000208
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000205
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.00028
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000217
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000237
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000322
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.00037
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000362
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000345
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000356
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000333
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000324
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000277
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000231
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000263
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000252
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000272
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000279
-        },
-        {
-          "name": "pull/blob-get",
           "status": "passed",
           "duration_seconds": 0.000228
         },
         {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000237
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000231
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000215
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000164
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000166
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000164
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000212
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000166
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000167
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000164
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000158
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000247
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000275
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.00028
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000269
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000292
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000277
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000311
+        },
+        {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000226
+          "duration_seconds": 0.000186
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000205
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000191
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000172
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000193
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000212
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.00022
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000211
         },
         {
           "name": "referrers",
           "status": "passed",
-          "duration_seconds": 0.001467
+          "duration_seconds": 0.001122
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.001228
+          "duration_seconds": 0.000416
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000758
+          "duration_seconds": 0.000626
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.001039
+          "duration_seconds": 0.000605
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001121
+          "duration_seconds": 0.000731
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001083
+          "duration_seconds": 0.000643
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001041
+          "duration_seconds": 0.000655
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.00071
+          "duration_seconds": 0.000467
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00025,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000197,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000233,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000212,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000199,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000236,
-          "message": "registry returned status 405"
-        },
-        {
-          "name": "delete/blob-delete",
-          "status": "skipped",
-          "duration_seconds": 0.000212,
+          "duration_seconds": 0.00016,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
           "duration_seconds": 0.000198,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.000198,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.000159,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.000156,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.000184,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.00017,
+          "message": "registry returned status 405"
+        },
+        {
+          "name": "delete/blob-delete",
+          "status": "skipped",
+          "duration_seconds": 0.000174,
           "message": "registry returned status 405"
         }
       ]
@@ -2718,360 +2718,360 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000942
+          "duration_seconds": 0.000702
         },
         {
           "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000698
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000698
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.0007
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000853
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000721
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000756
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000633
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000752
+        },
+        {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000754
+        },
+        {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000754
+        },
+        {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000698
+        },
+        {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.00099
+        },
+        {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.001076
+        },
+        {
+          "name": "push/manifest-by-digest",
           "status": "passed",
           "duration_seconds": 0.001013
         },
         {
-          "name": "push/blob-post-put",
+          "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.0008
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.000979
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.00114
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.001077
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.000996
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.001382
-        },
-        {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.001533
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001416
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001235
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001145
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001646
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001649
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001601
+          "duration_seconds": 0.000692
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000984
-        },
-        {
-          "name": "push/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.001381
+          "duration_seconds": 0.000956
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000541
+          "duration_seconds": 0.000324
         },
         {
           "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000283
-        },
-        {
-          "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000317
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000264
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000294
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000338
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000275
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000233
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000242
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000237
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000278
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000245
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000202
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000272
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000225
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000214
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000213
-        },
-        {
-          "name": "head/blob-head",
           "status": "passed",
           "duration_seconds": 0.000227
         },
         {
-          "name": "pull/manifest-by-tag",
+          "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.00033
+          "duration_seconds": 0.000208
         },
         {
-          "name": "pull/manifest-by-tag",
+          "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000414
+          "duration_seconds": 0.000182
         },
         {
-          "name": "pull/manifest-by-digest",
+          "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00038
+          "duration_seconds": 0.000202
         },
         {
-          "name": "pull/manifest-by-digest",
+          "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000354
+          "duration_seconds": 0.000217
         },
         {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000317
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000339
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000361
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000356
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000284
-        },
-        {
-          "name": "pull/blob-get",
+          "name": "head/manifest-head-by-digest",
           "status": "passed",
           "duration_seconds": 0.000242
         },
         {
-          "name": "pull/blob-get",
+          "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000293
+          "duration_seconds": 0.000188
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000201
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000193
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000169
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000217
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000184
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000186
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000164
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000175
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000173
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000191
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000292
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000254
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000276
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000283
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000245
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000259
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000268
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.00027
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000266
+          "duration_seconds": 0.000211
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000275
+          "duration_seconds": 0.000208
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000288
+          "duration_seconds": 0.000243
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000256
+          "duration_seconds": 0.000197
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000246
+          "duration_seconds": 0.000178
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.00026
+          "duration_seconds": 0.000166
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000183
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000174
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000195
         },
         {
           "name": "referrers",
           "status": "passed",
-          "duration_seconds": 0.000905
+          "duration_seconds": 0.000631
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.003728
+          "duration_seconds": 0.000481
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.001981
+          "duration_seconds": 0.000665
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001154
+          "duration_seconds": 0.000687
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001004
+          "duration_seconds": 0.000657
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001106
+          "duration_seconds": 0.000607
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000788
+          "duration_seconds": 0.000512
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000821
+          "duration_seconds": 0.000432
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000771
+          "duration_seconds": 0.000511
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000231,
+          "duration_seconds": 0.000167,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000245,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000213,
+          "duration_seconds": 0.00017,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000227,
+          "duration_seconds": 0.000156,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000219,
+          "duration_seconds": 0.000168,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000205,
+          "duration_seconds": 0.000185,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000222,
+          "duration_seconds": 0.000178,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000197,
+          "duration_seconds": 0.000162,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000202,
+          "duration_seconds": 0.000181,
           "message": "registry returned status 405"
         }
       ]
@@ -3086,93 +3086,93 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001125
+          "duration_seconds": 0.000716
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000982
+          "duration_seconds": 0.000699
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001681
+          "duration_seconds": 0.00095
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001405
+          "duration_seconds": 0.000915
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000258
+          "duration_seconds": 0.000163
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000272
+          "duration_seconds": 0.000211
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000343
+          "duration_seconds": 0.000209
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000206
+          "duration_seconds": 0.000182
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000312
+          "duration_seconds": 0.000178
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000421
+          "duration_seconds": 0.000304
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000397
+          "duration_seconds": 0.000285
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000268
+          "duration_seconds": 0.000211
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000304
+          "duration_seconds": 0.000223
         },
         {
           "name": "referrers",
           "status": "passed",
-          "duration_seconds": 0.000935
+          "duration_seconds": 0.000467
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.001373
+          "duration_seconds": 0.000619
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.001134
+          "duration_seconds": 0.00067
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000238,
+          "duration_seconds": 0.000185,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000215,
+          "duration_seconds": 0.000213,
           "message": "registry returned status 405"
         }
       ]
@@ -3187,7 +3187,12 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000977
+          "duration_seconds": 0.000844
+        },
+        {
+          "name": "push/blob-post-put",
+          "status": "passed",
+          "duration_seconds": 0.000693
         },
         {
           "name": "push/blob-post-put",
@@ -3195,101 +3200,96 @@
           "duration_seconds": 0.000868
         },
         {
-          "name": "push/blob-post-put",
-          "status": "passed",
-          "duration_seconds": 0.001057
-        },
-        {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001349
+          "duration_seconds": 0.000898
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001161
+          "duration_seconds": 0.00087
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000192
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000295
+          "duration_seconds": 0.000189
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000293
+          "duration_seconds": 0.000214
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000169
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000232
+          "duration_seconds": 0.000192
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000264
+          "duration_seconds": 0.000184
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000442
+          "duration_seconds": 0.000369
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000453
+          "duration_seconds": 0.000346
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000272
+          "duration_seconds": 0.000216
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000242
+          "duration_seconds": 0.000189
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000258
+          "duration_seconds": 0.000212
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000746
+          "duration_seconds": 0.000496
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000818
+          "duration_seconds": 0.000611
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000239,
+          "duration_seconds": 0.00028,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000222,
+          "duration_seconds": 0.000234,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000216,
+          "duration_seconds": 0.000167,
           "message": "registry returned status 405"
         }
       ]
@@ -3304,88 +3304,88 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.00099
+          "duration_seconds": 0.000666
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000988
+          "duration_seconds": 0.000763
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001362
+          "duration_seconds": 0.001206
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001309
+          "duration_seconds": 0.000784
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000272
+          "duration_seconds": 0.000195
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000275
+          "duration_seconds": 0.00024
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000276
+          "duration_seconds": 0.000228
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000267
+          "duration_seconds": 0.000193
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000235
+          "duration_seconds": 0.000178
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000424
+          "duration_seconds": 0.000298
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000374
+          "duration_seconds": 0.000276
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000294
+          "duration_seconds": 0.0002
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.00028
+          "duration_seconds": 0.000226
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.002879
+          "duration_seconds": 0.000513
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000772
+          "duration_seconds": 0.000466
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00025,
+          "duration_seconds": 0.000167,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.0002,
+          "duration_seconds": 0.000151,
           "message": "registry returned status 405"
         }
       ]
@@ -3400,212 +3400,212 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000938
+          "duration_seconds": 0.000709
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000961
+          "duration_seconds": 0.000692
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001063
+          "duration_seconds": 0.000671
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000878
+          "duration_seconds": 0.000707
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000857
+          "duration_seconds": 0.000671
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000898
+          "duration_seconds": 0.000677
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001175
+          "duration_seconds": 0.000804
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001143
+          "duration_seconds": 0.000792
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001167
+          "duration_seconds": 0.000669
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001053
+          "duration_seconds": 0.000631
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000249
+          "duration_seconds": 0.000166
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.00031
+          "duration_seconds": 0.00022
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000269
+          "duration_seconds": 0.000231
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000304
+          "duration_seconds": 0.000199
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000312
+          "duration_seconds": 0.000169
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.00024
+          "duration_seconds": 0.000154
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000288
+          "duration_seconds": 0.000182
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000234
+          "duration_seconds": 0.000211
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000234
+          "duration_seconds": 0.000166
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000223
+          "duration_seconds": 0.000175
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000251
+          "duration_seconds": 0.000181
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000355
+          "duration_seconds": 0.000258
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000371
+          "duration_seconds": 0.00028
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000366
+          "duration_seconds": 0.000243
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000384
+          "duration_seconds": 0.000269
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000307
+          "duration_seconds": 0.00018
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000253
+          "duration_seconds": 0.000239
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000301
+          "duration_seconds": 0.000214
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000306
+          "duration_seconds": 0.000185
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000267
+          "duration_seconds": 0.000209
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000286
+          "duration_seconds": 0.000174
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000818
+          "duration_seconds": 0.000456
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000782
+          "duration_seconds": 0.000473
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.00076
+          "duration_seconds": 0.00045
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000751
+          "duration_seconds": 0.00049
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000269,
+          "duration_seconds": 0.000176,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000223,
+          "duration_seconds": 0.000168,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000234,
+          "duration_seconds": 0.000126,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000224,
+          "duration_seconds": 0.000148,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000196,
+          "duration_seconds": 0.000145,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000209,
+          "duration_seconds": 0.000144,
           "message": "registry returned status 405"
         }
       ]
@@ -3620,67 +3620,67 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001063
+          "duration_seconds": 0.000674
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001076
+          "duration_seconds": 0.00064
         },
         {
           "name": "push/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.001004
+          "duration_seconds": 0.000599
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000275
+          "duration_seconds": 0.000214
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000298
+          "duration_seconds": 0.000232
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000258
+          "duration_seconds": 0.000205
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000235
+          "duration_seconds": 0.000177
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000335
+          "duration_seconds": 0.000231
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000326
+          "duration_seconds": 0.000202
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000253
+          "duration_seconds": 0.000229
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000776
+          "duration_seconds": 0.000395
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000776
+          "duration_seconds": 0.000492
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000238,
+          "duration_seconds": 0.000167,
           "message": "registry returned status 405"
         }
       ]
@@ -3695,192 +3695,192 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001057
+          "duration_seconds": 0.000695
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001037
+          "duration_seconds": 0.000692
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000946
+          "duration_seconds": 0.000627
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000979
+          "duration_seconds": 0.000624
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001672
+          "duration_seconds": 0.000677
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001239
+          "duration_seconds": 0.000785
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001311
+          "duration_seconds": 0.000799
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001311
+          "duration_seconds": 0.000773
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00119
+          "duration_seconds": 0.000794
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000253
+          "duration_seconds": 0.000206
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000324
+          "duration_seconds": 0.000278
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000308
+          "duration_seconds": 0.000222
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000299
+          "duration_seconds": 0.000214
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000173
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000272
+          "duration_seconds": 0.000198
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000257
+          "duration_seconds": 0.000183
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000286
+          "duration_seconds": 0.000175
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000271
+          "duration_seconds": 0.00019
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000295
+          "duration_seconds": 0.000176
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000444
+          "duration_seconds": 0.000318
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000436
+          "duration_seconds": 0.000291
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000354
+          "duration_seconds": 0.000268
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000265
+          "duration_seconds": 0.000186
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000277
+          "duration_seconds": 0.000201
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000322
+          "duration_seconds": 0.000204
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000297
+          "duration_seconds": 0.000209
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000275
+          "duration_seconds": 0.00024
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000331
+          "duration_seconds": 0.000204
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000798
+          "duration_seconds": 0.0005
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000723
+          "duration_seconds": 0.000455
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000815
+          "duration_seconds": 0.000506
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00023,
+          "duration_seconds": 0.000204,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000252,
+          "duration_seconds": 0.000193,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000242,
+          "duration_seconds": 0.000169,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000209,
+          "duration_seconds": 0.000185,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000211,
+          "duration_seconds": 0.000146,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000246,
+          "duration_seconds": 0.000143,
           "message": "registry returned status 405"
         }
       ]
@@ -3895,252 +3895,252 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000949
+          "duration_seconds": 0.00062
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000892
+          "duration_seconds": 0.000746
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001241
+          "duration_seconds": 0.000775
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001161
+          "duration_seconds": 0.000677
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001147
+          "duration_seconds": 0.000635
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001207
+          "duration_seconds": 0.000729
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.00123
+          "duration_seconds": 0.000723
         },
         {
           "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001196
-        },
-        {
-          "name": "push/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.001374
-        },
-        {
-          "name": "tag-list",
-          "status": "passed",
-          "duration_seconds": 0.000542
-        },
-        {
-          "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000272
-        },
-        {
-          "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000266
-        },
-        {
-          "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000265
-        },
-        {
-          "name": "head/manifest-head-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000283
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000258
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000232
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000248
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000245
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000225
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000279
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.00023
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000268
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000232
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000327
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000292
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.000363
-        },
-        {
-          "name": "pull/manifest-by-tag",
-          "status": "passed",
-          "duration_seconds": 0.00039
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000405
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000346
-        },
-        {
-          "name": "pull/manifest-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000314
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000276
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000264
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000231
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000269
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000271
-        },
-        {
-          "name": "pull/blob-get",
-          "status": "passed",
-          "duration_seconds": 0.000258
-        },
-        {
-          "name": "delete/tag-delete",
-          "status": "passed",
-          "duration_seconds": 0.000759
-        },
-        {
-          "name": "delete/tag-delete",
           "status": "passed",
           "duration_seconds": 0.000763
         },
         {
+          "name": "push/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000919
+        },
+        {
+          "name": "tag-list",
+          "status": "passed",
+          "duration_seconds": 0.000411
+        },
+        {
+          "name": "head/manifest-head-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.00021
+        },
+        {
+          "name": "head/manifest-head-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000189
+        },
+        {
+          "name": "head/manifest-head-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000177
+        },
+        {
+          "name": "head/manifest-head-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000199
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000235
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000206
+        },
+        {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000192
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000185
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000205
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000181
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000154
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000189
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000185
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000289
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000263
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.000233
+        },
+        {
+          "name": "pull/manifest-by-tag",
+          "status": "passed",
+          "duration_seconds": 0.00026
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000254
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000242
+        },
+        {
+          "name": "pull/manifest-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000227
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000194
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000195
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000186
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000195
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000182
+        },
+        {
+          "name": "pull/blob-get",
+          "status": "passed",
+          "duration_seconds": 0.000175
+        },
+        {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000768
+          "duration_seconds": 0.00048
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000774
+          "duration_seconds": 0.000485
+        },
+        {
+          "name": "delete/tag-delete",
+          "status": "passed",
+          "duration_seconds": 0.000863
+        },
+        {
+          "name": "delete/tag-delete",
+          "status": "passed",
+          "duration_seconds": 0.000516
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000761
+          "duration_seconds": 0.000527
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000754
+          "duration_seconds": 0.00051
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000789
+          "duration_seconds": 0.000466
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00023,
+          "duration_seconds": 0.00015,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000239,
+          "duration_seconds": 0.000179,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000202,
+          "duration_seconds": 0.000194,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000205,
+          "duration_seconds": 0.000174,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00019,
+          "duration_seconds": 0.000162,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.0002,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         }
       ]
@@ -4155,252 +4155,252 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.00096
+          "duration_seconds": 0.000702
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000881
+          "duration_seconds": 0.000643
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001082
+          "duration_seconds": 0.000689
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000917
+          "duration_seconds": 0.000686
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000922
+          "duration_seconds": 0.000664
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000984
+          "duration_seconds": 0.000782
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001325
+          "duration_seconds": 0.000792
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001398
+          "duration_seconds": 0.000904
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.001593
+          "duration_seconds": 0.001
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.000472
+          "duration_seconds": 0.000357
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000342
+          "duration_seconds": 0.000229
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.0003
+          "duration_seconds": 0.000219
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000259
+          "duration_seconds": 0.000195
         },
         {
           "name": "head/manifest-head-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000266
+          "duration_seconds": 0.000196
         },
         {
           "name": "head/manifest-head-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000277
+          "duration_seconds": 0.000238
         },
         {
           "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000273
-        },
-        {
-          "name": "head/manifest-head-by-digest",
-          "status": "passed",
-          "duration_seconds": 0.000236
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.00025
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000246
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000245
-        },
-        {
-          "name": "head/blob-head",
-          "status": "passed",
-          "duration_seconds": 0.000215
-        },
-        {
-          "name": "head/blob-head",
           "status": "passed",
           "duration_seconds": 0.000248
         },
         {
+          "name": "head/manifest-head-by-digest",
+          "status": "passed",
+          "duration_seconds": 0.000228
+        },
+        {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000235
+          "duration_seconds": 0.000174
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000166
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000209
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000194
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000166
+        },
+        {
+          "name": "head/blob-head",
+          "status": "passed",
+          "duration_seconds": 0.000174
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000352
+          "duration_seconds": 0.000259
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000309
+          "duration_seconds": 0.000271
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000345
+          "duration_seconds": 0.000322
         },
         {
           "name": "pull/manifest-by-tag",
           "status": "passed",
-          "duration_seconds": 0.000371
+          "duration_seconds": 0.000279
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000366
+          "duration_seconds": 0.000275
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000352
+          "duration_seconds": 0.000311
         },
         {
           "name": "pull/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000359
+          "duration_seconds": 0.000278
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000262
+          "duration_seconds": 0.000213
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000265
+          "duration_seconds": 0.00025
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000284
+          "duration_seconds": 0.000208
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000256
+          "duration_seconds": 0.000212
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000256
+          "duration_seconds": 0.000198
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000309
+          "duration_seconds": 0.000215
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000776
+          "duration_seconds": 0.000481
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000754
+          "duration_seconds": 0.000469
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000768
+          "duration_seconds": 0.000475
         },
         {
           "name": "delete/tag-delete",
           "status": "passed",
-          "duration_seconds": 0.000741
+          "duration_seconds": 0.000464
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000746
+          "duration_seconds": 0.000448
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000777
+          "duration_seconds": 0.000451
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000742
+          "duration_seconds": 0.000471
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000216,
+          "duration_seconds": 0.000174,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000206,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000206,
+          "duration_seconds": 0.000187,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000233,
+          "duration_seconds": 0.000173,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000205,
+          "duration_seconds": 0.000168,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000201,
+          "duration_seconds": 0.000181,
           "message": "registry returned status 405"
         }
       ]
@@ -4415,79 +4415,79 @@
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000944
+          "duration_seconds": 0.000772
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000846
+          "duration_seconds": 0.000635
         },
         {
           "name": "push/blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.001111
+          "duration_seconds": 0.000703
         },
         {
           "name": "push/manifest-by-digest",
           "status": "passed",
-          "duration_seconds": 0.000379
+          "duration_seconds": 0.000297
         },
         {
           "name": "tag-list",
           "status": "passed",
-          "duration_seconds": 0.00025
+          "duration_seconds": 0.000203
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000266
+          "duration_seconds": 0.000199
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000222
+          "duration_seconds": 0.000178
         },
         {
           "name": "head/blob-head",
           "status": "passed",
-          "duration_seconds": 0.000213
+          "duration_seconds": 0.000193
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.00032
+          "duration_seconds": 0.000187
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000276
+          "duration_seconds": 0.000192
         },
         {
           "name": "pull/blob-get",
           "status": "passed",
-          "duration_seconds": 0.000232
+          "duration_seconds": 0.000234
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000448
+          "duration_seconds": 0.000414
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000215,
+          "duration_seconds": 0.000169,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000203,
+          "duration_seconds": 0.000171,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000203,
+          "duration_seconds": 0.000145,
           "message": "registry returned status 405"
         }
       ]
@@ -4502,12 +4502,12 @@
         {
           "name": "by-digest",
           "status": "passed",
-          "duration_seconds": 0.000269
+          "duration_seconds": 0.0002
         },
         {
           "name": "by-tag",
           "status": "passed",
-          "duration_seconds": 0.000247
+          "duration_seconds": 0.000158
         }
       ]
     },
@@ -4521,38 +4521,38 @@
         {
           "name": "blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000963
+          "duration_seconds": 0.000842
         },
         {
           "name": "blob-post-put",
           "status": "passed",
-          "duration_seconds": 0.000863
+          "duration_seconds": 0.000734
         },
         {
           "name": "manifest-put",
           "status": "passed",
-          "duration_seconds": 0.000328
+          "duration_seconds": 0.000256
         },
         {
           "name": "manifest-get",
           "status": "passed",
-          "duration_seconds": 0.000252
+          "duration_seconds": 0.000182
         },
         {
           "name": "delete/manifest-delete",
           "status": "passed",
-          "duration_seconds": 0.000486
+          "duration_seconds": 0.000357
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.000199,
+          "duration_seconds": 0.000176,
           "message": "registry returned status 405"
         },
         {
           "name": "delete/blob-delete",
           "status": "skipped",
-          "duration_seconds": 0.00021,
+          "duration_seconds": 0.00017,
           "message": "registry returned status 405"
         }
       ]

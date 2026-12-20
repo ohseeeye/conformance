@@ -1,8 +1,8 @@
 config:
-  registry: target-zot-dnp7servrjw5:5000
+  registry: target-zot-dnpj68icmtzb:5000
   tls: disabled
-  repo1: conformance/zot/dnp7servrjw5/repo1
-  repo2: conformance/zot/dnp7servrjw5/repo2
+  repo1: conformance/zot/dnpj68icmtzb/repo1
+  repo2: conformance/zot/dnpj68icmtzb/repo2
   username: ""
   password: ""
   cacheAuth: true

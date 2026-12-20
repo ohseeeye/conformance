@@ -1,8 +1,8 @@
 config:
-  registry: target-distribution-dnp7shk34nwh:5000
+  registry: target-distribution-dnpj6azj50t0:5000
   tls: disabled
-  repo1: conformance/distribution/dnp7shk34nwh/repo1
-  repo2: conformance/distribution/dnp7shk34nwh/repo2
+  repo1: conformance/distribution/dnpj6azj50t0/repo1
+  repo2: conformance/distribution/dnpj6azj50t0/repo2
   username: ""
   password: ""
   cacheAuth: true
