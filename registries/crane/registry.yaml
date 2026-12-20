@@ -1,0 +1,16 @@
+id: crane
+name: go-containerregistry (crane)
+homepage: https://github.com/google/go-containerregistry
+tier: self-hosted
+version: latest
+notes: In-memory Go OCI registry served by crane registry serve.
+
+target:
+  image: gcr.io/go-containerregistry/crane:latest
+  port: 5000
+  args:
+    - registry
+    - serve
+    - --address
+    - :5000
+  healthcheck: /v2/

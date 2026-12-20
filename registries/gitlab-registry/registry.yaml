@@ -1,0 +1,13 @@
+id: gitlab-registry
+name: GitLab Container Registry
+homepage: https://gitlab.com/gitlab-org/container-registry
+tier: self-hosted
+version: master
+notes: Standalone GitLab Container Registry (filesystem mode, delete enabled).
+
+target:
+  image: registry.gitlab.com/gitlab-org/build/cng/gitlab-container-registry:master
+  port: 5000
+  mounts:
+    - config.yml:/etc/docker/registry/config.yml:ro
+  healthcheck: /v2/

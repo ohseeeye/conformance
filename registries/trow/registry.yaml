@@ -1,0 +1,11 @@
+id: trow
+name: Trow
+homepage: https://github.com/trow-registry/trow
+tier: self-hosted
+version: latest
+notes: Rust-based OCI container registry designed for Kubernetes clusters.
+
+target:
+  image: ghcr.io/trow-registry/trow:latest
+  port: 8000
+  healthcheck: /v2/
