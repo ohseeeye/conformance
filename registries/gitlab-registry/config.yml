@@ -2,7 +2,13 @@ version: 0.1
 log:
   level: warn
 database:
-  enabled: false
+  enabled: true
+  host: postgres
+  port: 5432
+  user: registry
+  password: registry-conformance
+  dbname: registry
+  sslmode: disable
 storage:
   filesystem:
     rootdirectory: /tmp/registry

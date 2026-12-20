@@ -3,11 +3,30 @@ name: GitLab Container Registry
 homepage: https://gitlab.com/gitlab-org/container-registry
 tier: self-hosted
 version: master
-notes: Standalone GitLab Container Registry (filesystem mode, delete enabled).
+notes: Standalone GitLab Container Registry with PostgreSQL metadata database enabled.
 
 target:
   image: registry.gitlab.com/gitlab-org/build/cng/gitlab-container-registry:master
   port: 5000
   mounts:
     - config.yml:/etc/docker/registry/config.yml:ro
+  sidecars:
+    - name: postgres
+      image: postgres:16-alpine
+      env:
+        POSTGRES_USER: registry
+        POSTGRES_PASSWORD: registry-conformance
+        POSTGRES_DB: registry
+      ready_cmd:
+        - pg_isready
+        - -U
+        - registry
+        - -d
+        - registry
+  init_cmd:
+    - registry
+    - database
+    - migrate
+    - up
+    - /etc/docker/registry/config.yml
   healthcheck: /v2/

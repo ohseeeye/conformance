@@ -33,13 +33,15 @@ type Registry struct {
 
 // TargetConfig describes how to start or connect to a registry under test.
 type TargetConfig struct {
-	// Self-hosted single-container target
+	// Self-hosted single-container target (with optional sidecars and init step)
 	Image       string            `yaml:"image,omitempty" json:"image,omitempty"`
 	Port        int               `yaml:"port,omitempty" json:"port,omitempty"`
 	Args        []string          `yaml:"args,omitempty" json:"args,omitempty"`
 	Env         map[string]string `yaml:"env,omitempty" json:"env,omitempty"`
 	Mounts      []string          `yaml:"mounts,omitempty" json:"mounts,omitempty"`
 	Healthcheck string            `yaml:"healthcheck,omitempty" json:"healthcheck,omitempty"`
+	Sidecars    []SidecarConfig   `yaml:"sidecars,omitempty" json:"sidecars,omitempty"`
+	InitCmd     []string          `yaml:"init_cmd,omitempty" json:"init_cmd,omitempty"`
 
 	// Managed / remote target
 	Registry       string `yaml:"registry,omitempty" json:"registry,omitempty"`
@@ -50,6 +52,17 @@ type TargetConfig struct {
 	PasswordEnv    string `yaml:"password_env,omitempty" json:"password_env,omitempty"`
 	SetupScript    string `yaml:"setup_script,omitempty" json:"setup_script,omitempty"`
 	TeardownScript string `yaml:"teardown_script,omitempty" json:"teardown_script,omitempty"`
+}
+
+// SidecarConfig defines a helper container started on the same Docker network as a self-hosted target.
+type SidecarConfig struct {
+	Name     string            `yaml:"name" json:"name"`
+	Image    string            `yaml:"image" json:"image"`
+	Port     int               `yaml:"port,omitempty" json:"port,omitempty"`
+	Args     []string          `yaml:"args,omitempty" json:"args,omitempty"`
+	Env      map[string]string `yaml:"env,omitempty" json:"env,omitempty"`
+	Mounts   []string          `yaml:"mounts,omitempty" json:"mounts,omitempty"`
+	ReadyCmd []string          `yaml:"ready_cmd,omitempty" json:"ready_cmd,omitempty"`
 }
 
 // ConformanceOverrides customizes how the upstream OCI conformance suite runs.
@@ -134,6 +147,14 @@ func (r *Registry) Validate() error {
 		}
 		if r.Target.TLS == "" {
 			r.Target.TLS = "disabled"
+		}
+		for i, sc := range r.Target.Sidecars {
+			if sc.Name == "" {
+				return fmt.Errorf("target.sidecars[%d].name is required", i)
+			}
+			if sc.Image == "" {
+				return fmt.Errorf("target.sidecars[%d].image is required", i)
+			}
 		}
 	case TierManaged:
 		if r.Target.Registry == "" {

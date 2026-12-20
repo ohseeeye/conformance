@@ -6,6 +6,7 @@ import (
 	"embed"
 	"fmt"
 	"io"
+	"net"
 	"net/http"
 	"os"
 	"os/exec"
@@ -113,6 +114,36 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 			defer cancel()
 			_, _ = runCmd(rmCtx, "", "docker", "network", "rm", dockerNet)
 		})
+
+		for _, sc := range reg.Target.Sidecars {
+			if opts.PullImage {
+				fmt.Fprintf(opts.LogWriter, "==> Pulling sidecar %s (%s)\n", sc.Name, sc.Image)
+				if out, err := runCmd(ctx, "", "docker", "pull", sc.Image); err != nil {
+					return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("docker pull sidecar %s: %w\n%s", sc.Image, err, out))
+				}
+			}
+			scCID, scHostPort, err := startSidecar(ctx, reg.Dir, sc, dockerNet, runID, opts.LogWriter)
+			if err != nil {
+				return writeErrorResult(absOutDir, reg, imageDigest, start, err)
+			}
+			cid := scCID
+			cleanupFns = append(cleanupFns, func() {
+				stopCtx, cancel := context.WithTimeout(context.Background(), 30*time.Second)
+				defer cancel()
+				_, _ = runCmd(stopCtx, "", "docker", "rm", "-f", cid)
+			})
+			if err := waitForSidecar(ctx, sc, cid, scHostPort, 60*time.Second, opts.LogWriter); err != nil {
+				logs, _ := runCmd(context.Background(), "", "docker", "logs", "--tail", "50", cid)
+				return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("sidecar %s readiness failed: %w\nlogs:\n%s", sc.Name, err, logs))
+			}
+		}
+
+		if len(reg.Target.InitCmd) > 0 {
+			fmt.Fprintf(opts.LogWriter, "==> Running init command for %s\n", reg.ID)
+			if out, err := runInitCmd(ctx, reg, dockerNet); err != nil {
+				return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("init_cmd failed: %w\n%s", err, out))
+			}
+		}
 
 		targetName := fmt.Sprintf("target-%s-%s", reg.ID, runID)
 		containerID, hostPort, err := startSelfHosted(ctx, reg, dockerNet, targetName, opts.LogWriter)
@@ -327,6 +358,116 @@ func resolveRepos(reg *config.Registry, runID string) (string, string, error) {
 		}
 	}
 	return repo1, repo2, nil
+}
+
+func startSidecar(ctx context.Context, baseDir string, sc config.SidecarConfig, networkName, runID string, logw io.Writer) (containerID string, hostPort int, err error) {
+	containerName := fmt.Sprintf("sidecar-%s-%s", sc.Name, runID)
+	args := []string{
+		"run", "-d",
+		"--name", containerName,
+		"--network", networkName,
+		"--network-alias", sc.Name,
+	}
+	if sc.Port > 0 && len(sc.ReadyCmd) == 0 {
+		args = append(args, "-p", fmt.Sprintf("127.0.0.1:0:%d", sc.Port))
+	}
+	args = appendEnvAndMounts(args, baseDir, sc.Env, sc.Mounts)
+	args = append(args, sc.Image)
+	args = append(args, sc.Args...)
+
+	fmt.Fprintf(logw, "==> Starting sidecar %s (%s)\n", sc.Name, sc.Image)
+	out, err := runCmd(ctx, baseDir, "docker", args...)
+	if err != nil {
+		return "", 0, fmt.Errorf("starting sidecar %s: %w\n%s", sc.Name, err, out)
+	}
+	containerID = strings.TrimSpace(out)
+
+	if sc.Port > 0 && len(sc.ReadyCmd) == 0 {
+		portOut, err := runCmd(ctx, "", "docker", "port", containerID, fmt.Sprintf("%d/tcp", sc.Port))
+		if err != nil {
+			_, _ = runCmd(context.Background(), "", "docker", "rm", "-f", containerID)
+			return "", 0, fmt.Errorf("inspecting sidecar %s port: %w\n%s", sc.Name, err, portOut)
+		}
+		firstLine := strings.TrimSpace(strings.Split(strings.TrimSpace(portOut), "\n")[0])
+		if idx := strings.LastIndex(firstLine, ":"); idx >= 0 {
+			hostPort, err = strconv.Atoi(firstLine[idx+1:])
+			if err != nil {
+				_, _ = runCmd(context.Background(), "", "docker", "rm", "-f", containerID)
+				return "", 0, fmt.Errorf("parsing sidecar %s port: %w", sc.Name, err)
+			}
+		}
+	}
+	return containerID, hostPort, nil
+}
+
+func waitForSidecar(ctx context.Context, sc config.SidecarConfig, containerID string, hostPort int, timeout time.Duration, logw io.Writer) error {
+	if len(sc.ReadyCmd) == 0 && hostPort == 0 {
+		return nil
+	}
+	fmt.Fprintf(logw, "==> Waiting for sidecar %s\n", sc.Name)
+	deadline := time.Now().Add(timeout)
+	var lastErr error
+	for time.Now().Before(deadline) {
+		if len(sc.ReadyCmd) > 0 {
+			execArgs := append([]string{"exec", containerID}, sc.ReadyCmd...)
+			out, err := runCmd(ctx, "", "docker", execArgs...)
+			if err == nil {
+				return nil
+			}
+			lastErr = fmt.Errorf("%v: %s", err, strings.TrimSpace(out))
+		} else {
+			conn, err := net.DialTimeout("tcp", fmt.Sprintf("127.0.0.1:%d", hostPort), 2*time.Second)
+			if err == nil {
+				conn.Close()
+				return nil
+			}
+			lastErr = err
+		}
+		select {
+		case <-ctx.Done():
+			return ctx.Err()
+		case <-time.After(500 * time.Millisecond):
+		}
+	}
+	return fmt.Errorf("timed out waiting for sidecar %s: %v", sc.Name, lastErr)
+}
+
+func runInitCmd(ctx context.Context, reg *config.Registry, networkName string) (string, error) {
+	args := []string{
+		"run", "--rm",
+		"--entrypoint", "",
+		"--network", networkName,
+	}
+	args = appendEnvAndMounts(args, reg.Dir, reg.Target.Env, reg.Target.Mounts)
+	args = append(args, reg.Target.Image)
+	args = append(args, reg.Target.InitCmd...)
+	return runCmd(ctx, reg.Dir, "docker", args...)
+}
+
+func appendEnvAndMounts(args []string, baseDir string, env map[string]string, mounts []string) []string {
+	envKeys := make([]string, 0, len(env))
+	for k := range env {
+		envKeys = append(envKeys, k)
+	}
+	sort.Strings(envKeys)
+	for _, k := range envKeys {
+		args = append(args, "-e", k+"="+env[k])
+	}
+	for _, m := range mounts {
+		parts := strings.Split(m, ":")
+		if len(parts) < 2 {
+			continue
+		}
+		src := parts[0]
+		if !filepath.IsAbs(src) {
+			if abs, err := filepath.Abs(filepath.Join(baseDir, src)); err == nil {
+				src = abs
+			}
+		}
+		parts[0] = src
+		args = append(args, "-v", strings.Join(parts, ":"))
+	}
+	return args
 }
 
 func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, containerName string, logw io.Writer) (containerID string, hostPort int, err error) {
