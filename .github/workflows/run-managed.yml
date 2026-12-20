@@ -43,8 +43,35 @@ jobs:
           path: results/dockerhub/
           if-no-files-found: ignore
 
+  quay:
+    if: inputs.registry == '' || inputs.registry == 'quay'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: managed-registries
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run conformance for quay
+        env:
+          QUAY_NAMESPACE: ${{ vars.QUAY_NAMESPACE || 'jcarterdocker' }}
+          QUAY_USERNAME: ${{ secrets.QUAY_USERNAME }}
+          QUAY_PASSWORD: ${{ secrets.QUAY_PASSWORD }}
+        run: go run ./cmd/runner run --out results quay
+
+      - name: Upload result artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-quay
+          path: results/quay/
+          if-no-files-found: ignore
+
   commit-results:
-    needs: [dockerhub]
+    needs: [dockerhub, quay]
     if: always()
     runs-on: ubuntu-latest
     steps:

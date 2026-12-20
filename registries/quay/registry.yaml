@@ -1,0 +1,13 @@
+id: quay
+name: Quay.io
+homepage: https://quay.io
+tier: managed
+notes: Tested against dedicated conformance repositories on Quay.io.
+
+target:
+  registry: quay.io
+  tls: enabled
+  repo1: ${QUAY_NAMESPACE}/conformance-repo1
+  repo2: ${QUAY_NAMESPACE}/conformance-repo2
+  username_env: QUAY_USERNAME
+  password_env: QUAY_PASSWORD
