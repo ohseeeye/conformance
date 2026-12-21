@@ -100,8 +100,35 @@ jobs:
           path: results/ghcr/
           if-no-files-found: ignore
 
+  cloudsmith:
+    if: inputs.registry == '' || inputs.registry == 'cloudsmith'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: managed-registries
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run conformance for cloudsmith
+        env:
+          CLOUDSMITH_ORG: ${{ vars.CLOUDSMITH_ORG || 'ohseeeye' }}
+          CLOUDSMITH_USERNAME: ${{ secrets.CLOUDSMITH_USERNAME }}
+          CLOUDSMITH_PASSWORD: ${{ secrets.CLOUDSMITH_PASSWORD }}
+        run: go run ./cmd/runner run --out results cloudsmith
+
+      - name: Upload result artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-cloudsmith
+          path: results/cloudsmith/
+          if-no-files-found: ignore
+
   commit-results:
-    needs: [dockerhub, quay, ghcr]
+    needs: [dockerhub, quay, ghcr, cloudsmith]
     if: always()
     runs-on: ubuntu-latest
     steps:

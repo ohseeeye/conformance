@@ -1,0 +1,13 @@
+id: cloudsmith
+name: Cloudsmith
+homepage: https://cloudsmith.com
+tier: managed
+notes: Tested against dedicated conformance repositories on Cloudsmith (docker.cloudsmith.io).
+
+target:
+  registry: docker.cloudsmith.io
+  tls: enabled
+  repo1: ${CLOUDSMITH_ORG}/conformance-repo1/test
+  repo2: ${CLOUDSMITH_ORG}/conformance-repo2/test
+  username_env: CLOUDSMITH_USERNAME
+  password_env: CLOUDSMITH_PASSWORD
