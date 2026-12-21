@@ -103,7 +103,7 @@ jobs:
   cloudsmith:
     if: inputs.registry == '' || inputs.registry == 'cloudsmith'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     environment: managed-registries
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
@@ -117,7 +117,7 @@ jobs:
           CLOUDSMITH_ORG: ${{ vars.CLOUDSMITH_ORG || 'ohseeeye' }}
           CLOUDSMITH_USERNAME: ${{ secrets.CLOUDSMITH_USERNAME }}
           CLOUDSMITH_PASSWORD: ${{ secrets.CLOUDSMITH_PASSWORD }}
-        run: go run ./cmd/runner run --out results cloudsmith
+        run: go run ./cmd/runner run --timeout 40m --out results cloudsmith
 
       - name: Upload result artifact
         uses: actions/upload-artifact@v4

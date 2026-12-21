@@ -290,7 +290,11 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 
 	parsed, parseErr := results.ParseRaw(rawYAMLPath, rawJUnitPath)
 	if parseErr != nil {
-		msg := fmt.Errorf("conformance run produced no parseable results (run err: %v; parse err: %w)", runErr, parseErr)
+		tail := strings.TrimSpace(runOut)
+		if len(tail) > 2000 {
+			tail = tail[len(tail)-2000:]
+		}
+		msg := fmt.Errorf("conformance run produced no parseable results (run err: %v; parse err: %w)\nrunner output tail:\n%s", runErr, parseErr, tail)
 		return writeErrorResult(absOutDir, reg, imageDigest, start, msg)
 	}
 
