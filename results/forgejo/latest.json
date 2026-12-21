@@ -1,0 +1,51 @@
+{
+  "registry": {
+    "id": "forgejo",
+    "name": "Forgejo",
+    "homepage": "https://forgejo.org",
+    "tier": "self-hosted",
+    "version": "11",
+    "image": "codeberg.org/forgejo/forgejo:11",
+    "image_digest": "sha256:946243edbab116d5bb78b73ea68af6f3d69229ba1b1ed958dd82c3481167f3e0",
+    "notes": "Self-hosted Forgejo (SQLite) with built-in OCI container package registry."
+  },
+  "spec": {
+    "version": "",
+    "commit": ""
+  },
+  "run": {
+    "timestamp": "2026-12-21T12:35:00.788014297Z",
+    "duration_seconds": 9.660149494,
+    "status": "error",
+    "error_message": "setup script failed: exit status 2\nsh: 0: cannot open registries/forgejo/setup.sh: No such file\n",
+    "tls": "disabled",
+    "has_html_report": false,
+    "has_raw_yaml": false
+  },
+  "summary": {
+    "apis": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "data": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "tests": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "total": 0,
+      "pass_rate": 0
+    }
+  },
+  "apis": null,
+  "data": null,
+  "groups": null
+}
