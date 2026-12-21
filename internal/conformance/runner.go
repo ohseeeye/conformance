@@ -205,14 +205,20 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 	)
 
 	if reg.Target.SetupScript != "" {
-		scriptPath := filepath.Join(reg.Dir, reg.Target.SetupScript)
+		scriptPath, err := filepath.Abs(filepath.Join(reg.Dir, reg.Target.SetupScript))
+		if err != nil {
+			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("resolving setup script: %w", err))
+		}
 		fmt.Fprintf(opts.LogWriter, "==> Running setup script %s\n", scriptPath)
 		if out, err := runScript(ctx, reg.Dir, scriptPath, hookEnv); err != nil {
 			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("setup script failed: %w\n%s", err, out))
 		}
 	}
 	if reg.Target.TeardownScript != "" {
-		scriptPath := filepath.Join(reg.Dir, reg.Target.TeardownScript)
+		scriptPath, err := filepath.Abs(filepath.Join(reg.Dir, reg.Target.TeardownScript))
+		if err != nil {
+			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("resolving teardown script: %w", err))
+		}
 		cleanupFns = append(cleanupFns, func() {
 			tdCtx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
 			defer cancel()
