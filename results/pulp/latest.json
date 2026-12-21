@@ -1,0 +1,51 @@
+{
+  "registry": {
+    "id": "pulp",
+    "name": "Pulp Container",
+    "homepage": "https://pulpproject.org",
+    "tier": "self-hosted",
+    "version": "latest",
+    "image": "pulp/pulp:latest",
+    "image_digest": "sha256:d2d139082305d7067f49fa56d6f6ebae6f3633ee033f145047144c826f3ccc69",
+    "notes": "Pulp all-in-one container (pulp/pulp) with pulp_container OCI registry plugin."
+  },
+  "spec": {
+    "version": "",
+    "commit": ""
+  },
+  "run": {
+    "timestamp": "2026-12-21T12:35:11.552573983Z",
+    "duration_seconds": 144.56745054,
+    "status": "error",
+    "error_message": "healthcheck failed: timed out waiting for http://127.0.0.1:32768/pulp/api/v3/status/: HTTP 500\ncontainer logs:\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/utils/deprecation.py\", line 119, in __call__\n    response = self.process_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/middleware.py\", line 12, in process_request\n    request._messages = default_storage(request)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/__init__.py\", line 12, in default_storage\n    return import_string(settings.MESSAGE_STORAGE)(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/fallback.py\", line 17, in __init__\n    storage_class(*args, **kwargs) for storage_class in self.storage_classes\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/cookie.py\", line 92, in __init__\n    self.signer = signing.get_cookie_signer(salt=self.key_salt)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/core/signing.py\", line 136, in get_cookie_signer\n    key=_cookie_signer_key(settings.SECRET_KEY),\n                           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/conf/__init__.py\", line 90, in __getattr__\n    raise ImproperlyConfigured(\"The SECRET_KEY setting must not be empty.\")\ndjango.core.exceptions.ImproperlyConfigured: The SECRET_KEY setting must not be empty.\n('pulp [2041f73575f148cabcb0ad25d314e093]: ::1 - - [21/Dec/2026:12:37:35 +0000] \"GET /pulp/api/v3/status/ HTTP/1.0\" 500 145 \"-\" \"Go-http-client/1.1\"',)\npulp [d9650178761f448eb07f133d0430c0be]: django.request:ERROR: Internal Server Error: /pulp/api/v3/status/\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/django/core/handlers/exception.py\", line 55, in inner\n    response = get_response(request)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/utils/deprecation.py\", line 119, in __call__\n    response = self.process_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/middleware.py\", line 12, in process_request\n    request._messages = default_storage(request)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/__init__.py\", line 12, in default_storage\n    return import_string(settings.MESSAGE_STORAGE)(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/fallback.py\", line 17, in __init__\n    storage_class(*args, **kwargs) for storage_class in self.storage_classes\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/contrib/messages/storage/cookie.py\", line 92, in __init__\n    self.signer = signing.get_cookie_signer(salt=self.key_salt)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/core/signing.py\", line 136, in get_cookie_signer\n    key=_cookie_signer_key(settings.SECRET_KEY),\n                           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/django/conf/__init__.py\", line 90, in __getattr__\n    raise ImproperlyConfigured(\"The SECRET_KEY setting must not be empty.\")\ndjango.core.exceptions.ImproperlyConfigured: The SECRET_KEY setting must not be empty.\n('pulp [d9650178761f448eb07f133d0430c0be]: ::1 - - [21/Dec/2026:12:37:35 +0000] \"GET /pulp/api/v3/status/ HTTP/1.0\" 500 145 \"-\" \"Go-http-client/1.1\"',)\n",
+    "tls": "disabled",
+    "has_html_report": false,
+    "has_raw_yaml": false
+  },
+  "summary": {
+    "apis": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "data": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "tests": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "total": 0,
+      "pass_rate": 0
+    }
+  },
+  "apis": null,
+  "data": null,
+  "groups": null
+}
