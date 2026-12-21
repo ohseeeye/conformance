@@ -166,7 +166,7 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 			logs, _ := runCmd(context.Background(), "", "docker", "logs", "--tail", "50", containerID)
 			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("healthcheck failed: %w\ncontainer logs:\n%s", err, logs))
 		}
-		registryHost = fmt.Sprintf("%s:%d", targetName, reg.Target.Port)
+		registryHost = fmt.Sprintf("%s:%d", reg.ID, reg.Target.Port)
 
 	case config.TierManaged:
 		host, err := config.ExpandEnv(reg.Target.Registry)
@@ -493,6 +493,7 @@ func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, con
 		"run", "-d",
 		"--name", containerName,
 		"--network", networkName,
+		"--network-alias", reg.ID,
 		"-p", fmt.Sprintf("127.0.0.1:0:%d", reg.Target.Port),
 	}
 

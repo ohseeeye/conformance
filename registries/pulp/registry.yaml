@@ -10,7 +10,7 @@ target:
   port: 80
   env:
     PULP_SECRET_KEY: conformance-secret-key-not-for-production
-    PULP_CONTENT_ORIGIN: http://localhost:80
+    PULP_CONTENT_ORIGIN: http://pulp:80
     PULP_TOKEN_AUTH_DISABLED: "true"
   username: admin
   password: conformance-pass
