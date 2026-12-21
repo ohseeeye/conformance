@@ -1,0 +1,48 @@
+{
+  "registry": {
+    "id": "cloudsmith",
+    "name": "Cloudsmith",
+    "homepage": "https://cloudsmith.com",
+    "tier": "managed",
+    "notes": "Tested against dedicated conformance repositories on Cloudsmith (docker.cloudsmith.io)."
+  },
+  "spec": {
+    "version": "",
+    "commit": ""
+  },
+  "run": {
+    "timestamp": "2026-12-21T15:50:30.623516046Z",
+    "duration_seconds": 900.004927977,
+    "status": "error",
+    "error_message": "conformance run produced no parseable results (run err: signal: killed; parse err: reading /tmp/oci-conformance-cloudsmith-3867084616/raw-results/results.yaml: open /tmp/oci-conformance-cloudsmith-3867084616/raw-results/results.yaml: no such file or directory)",
+    "tls": "enabled",
+    "has_html_report": false,
+    "has_raw_yaml": false
+  },
+  "summary": {
+    "apis": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "data": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "disabled": 0,
+      "total": 0
+    },
+    "tests": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "total": 0,
+      "pass_rate": 0
+    }
+  },
+  "apis": null,
+  "data": null,
+  "groups": null
+}
