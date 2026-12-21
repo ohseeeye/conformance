@@ -1,8 +1,8 @@
 config:
-  registry: target-gitlab-registry-dnpj66rkmy08:5000
+  registry: target-gitlab-registry-dnqeva31j52x:5000
   tls: disabled
-  repo1: conformance/gitlab-registry/dnpj66rkmy08/repo1
-  repo2: conformance/gitlab-registry/dnpj66rkmy08/repo2
+  repo1: conformance/gitlab-registry/dnqeva31j52x/repo1
+  repo2: conformance/gitlab-registry/dnqeva31j52x/repo2
   username: ""
   password: ""
   cacheAuth: true
@@ -81,17 +81,17 @@ apis:
   Tag delete atomic: Pass
   Tag listing: FAIL
 data:
-  Artifact: Pass
-  Artifact Index: Pass
-  Artifact without Layers: Pass
+  Artifact: FAIL
+  Artifact Index: FAIL
+  Artifact without Layers: FAIL
   Artifacts with Subject: FAIL
-  Bad Digest Image: FAIL
+  Bad Digest Image: Pass
   Blobs sha256: FAIL
   Blobs sha512: FAIL
   Custom Fields: Pass
   Data Field: Pass
   Digest Algorithm sha512: FAIL
-  Empty Index: Pass
+  Empty Index: FAIL
   Image: Pass
   Image Uncompressed: Pass
   Image with Large Manifest: Pass
@@ -103,5 +103,5 @@ data:
   No Layers: Pass
   Non-distributable Layers: FAIL
   Sparse Manifests: Disabled
-  Tag Param: FAIL
+  Tag Param: Pass
   Tag Param sha512: FAIL
