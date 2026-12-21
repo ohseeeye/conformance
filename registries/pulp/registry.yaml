@@ -1,0 +1,16 @@
+id: pulp
+name: Pulp Container
+homepage: https://pulpproject.org
+tier: self-hosted
+version: latest
+notes: Pulp all-in-one container (pulp/pulp) with pulp_container OCI registry plugin.
+
+target:
+  image: pulp/pulp:latest
+  port: 80
+  username: admin
+  password: conformance-pass
+  repo1: conformance/repo1
+  repo2: conformance/repo2
+  setup_script: setup.sh
+  healthcheck: /pulp/api/v3/status/

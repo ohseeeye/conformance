@@ -82,12 +82,14 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 	runID := strconv.FormatInt(start.UnixNano(), 36)
 
 	var (
-		registryHost string
-		dockerNet    string
-		imageDigest  string
-		username     string
-		password     string
-		cleanupFns   []func()
+		registryHost  string
+		dockerNet     string
+		targetCID     string
+		targetHostPrt int
+		imageDigest   string
+		username      string
+		password      string
+		cleanupFns    []func()
 	)
 	defer func() {
 		for i := len(cleanupFns) - 1; i >= 0; i-- {
@@ -150,6 +152,8 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 		if err != nil {
 			return writeErrorResult(absOutDir, reg, imageDigest, start, err)
 		}
+		targetCID = containerID
+		targetHostPrt = hostPort
 		cleanupFns = append(cleanupFns, func() {
 			stopCtx, cancel := context.WithTimeout(context.Background(), 30*time.Second)
 			defer cancel()
@@ -158,7 +162,7 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 
 		healthURL := fmt.Sprintf("http://127.0.0.1:%d%s", hostPort, reg.Target.Healthcheck)
 		fmt.Fprintf(opts.LogWriter, "==> Waiting for %s\n", healthURL)
-		if err := waitForHealth(ctx, healthURL, 60*time.Second); err != nil {
+		if err := waitForHealth(ctx, healthURL, 2*time.Minute); err != nil {
 			logs, _ := runCmd(context.Background(), "", "docker", "logs", "--tail", "50", containerID)
 			return writeErrorResult(absOutDir, reg, imageDigest, start, fmt.Errorf("healthcheck failed: %w\ncontainer logs:\n%s", err, logs))
 		}
@@ -170,12 +174,18 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 			return writeErrorResult(absOutDir, reg, "", start, fmt.Errorf("resolving target.registry: %w", err))
 		}
 		registryHost = host
+	}
 
-		if reg.Target.UsernameEnv != "" {
-			username = os.Getenv(reg.Target.UsernameEnv)
+	username = reg.Target.Username
+	if reg.Target.UsernameEnv != "" {
+		if v := os.Getenv(reg.Target.UsernameEnv); v != "" {
+			username = v
 		}
-		if reg.Target.PasswordEnv != "" {
-			password = os.Getenv(reg.Target.PasswordEnv)
+	}
+	password = reg.Target.Password
+	if reg.Target.PasswordEnv != "" {
+		if v := os.Getenv(reg.Target.PasswordEnv); v != "" {
+			password = v
 		}
 	}
 
@@ -190,6 +200,8 @@ func Run(ctx context.Context, reg *config.Registry, opts Options) (*results.Norm
 		"CONFORMANCE_REGISTRY="+registryHost,
 		"CONFORMANCE_REPO1="+repo1,
 		"CONFORMANCE_REPO2="+repo2,
+		"CONFORMANCE_CONTAINER_ID="+targetCID,
+		"CONFORMANCE_HOST_PORT="+strconv.Itoa(targetHostPrt),
 	)
 
 	if reg.Target.SetupScript != "" {

@@ -43,11 +43,13 @@ type TargetConfig struct {
 	Sidecars    []SidecarConfig   `yaml:"sidecars,omitempty" json:"sidecars,omitempty"`
 	InitCmd     []string          `yaml:"init_cmd,omitempty" json:"init_cmd,omitempty"`
 
-	// Managed / remote target
+	// Auth & remote / hook settings (usable by both self-hosted and managed targets)
 	Registry       string `yaml:"registry,omitempty" json:"registry,omitempty"`
 	TLS            string `yaml:"tls,omitempty" json:"tls,omitempty"` // enabled | disabled
 	Repo1          string `yaml:"repo1,omitempty" json:"repo1,omitempty"`
 	Repo2          string `yaml:"repo2,omitempty" json:"repo2,omitempty"`
+	Username       string `yaml:"username,omitempty" json:"username,omitempty"`
+	Password       string `yaml:"password,omitempty" json:"password,omitempty"`
 	UsernameEnv    string `yaml:"username_env,omitempty" json:"username_env,omitempty"`
 	PasswordEnv    string `yaml:"password_env,omitempty" json:"password_env,omitempty"`
 	SetupScript    string `yaml:"setup_script,omitempty" json:"setup_script,omitempty"`

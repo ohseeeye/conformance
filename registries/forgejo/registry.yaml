@@ -1,0 +1,21 @@
+id: forgejo
+name: Forgejo
+homepage: https://forgejo.org
+tier: self-hosted
+version: "11"
+notes: Self-hosted Forgejo (SQLite) with built-in OCI container package registry.
+
+target:
+  image: codeberg.org/forgejo/forgejo:11
+  port: 3000
+  env:
+    FORGEJO__security__INSTALL_LOCK: "true"
+    FORGEJO__database__DB_TYPE: sqlite3
+    FORGEJO__packages__ENABLED: "true"
+    FORGEJO__server__HTTP_PORT: "3000"
+  username: conformance
+  password: conformance-pass
+  repo1: conformance/repo1
+  repo2: conformance/repo2
+  setup_script: setup.sh
+  healthcheck: /v2/
