@@ -8,6 +8,10 @@ notes: Pulp all-in-one container (pulp/pulp) with pulp_container OCI registry pl
 target:
   image: pulp/pulp:latest
   port: 80
+  env:
+    PULP_SECRET_KEY: conformance-secret-key-not-for-production
+    PULP_CONTENT_ORIGIN: http://localhost:80
+    PULP_TOKEN_AUTH_DISABLED: "true"
   username: admin
   password: conformance-pass
   repo1: conformance/repo1
