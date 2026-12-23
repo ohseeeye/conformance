@@ -24,7 +24,7 @@ curl --fail-with-body -sS -u "admin:${INIT_PASS}" \
   -d "conformance-pass"
 
 # Accept the Nexus Community Edition EULA (required since 3.77.1+ for uploads/downloads).
-EULA_JSON=$(curl --fail-with-body -sS -u "admin:conformance-pass" "${API}/system/eula" | sed 's/"accepted":[[:space:]]*false/"accepted":true/')
+EULA_JSON=$(curl --fail-with-body -sS -u "admin:conformance-pass" "${API}/system/eula" | python3 -c 'import json, sys; d = json.load(sys.stdin); d["accepted"] = True; print(json.dumps(d))')
 curl --fail-with-body -sS -u "admin:conformance-pass" \
   -X POST "${API}/system/eula" \
   -H "Content-Type: application/json" \
