@@ -18,19 +18,19 @@ if [ -z "$INIT_PASS" ]; then
 fi
 
 # Set a known password for the conformance runner.
-curl -fsS -u "admin:${INIT_PASS}" \
+curl --fail-with-body -sS -u "admin:${INIT_PASS}" \
   -X PUT "${API}/security/users/admin/change-password" \
   -H "Content-Type: text/plain" \
   -d "conformance-pass"
 
 # Enable Docker Bearer Token Realm.
-curl -fsS -u "admin:conformance-pass" \
+curl --fail-with-body -sS -u "admin:conformance-pass" \
   -X PUT "${API}/security/realms/active" \
   -H "Content-Type: application/json" \
   -d '["NexusAuthenticatingRealm","NexusAuthorizingRealm","DockerToken"]'
 
 # Create a hosted Docker/OCI repository listening on HTTP port 5000.
-curl -fsS -u "admin:conformance-pass" \
+curl --fail-with-body -sS -u "admin:conformance-pass" \
   -X POST "${API}/repositories/docker/hosted" \
   -H "Content-Type: application/json" \
   -d '{
@@ -39,7 +39,7 @@ curl -fsS -u "admin:conformance-pass" \
     "storage": {
       "blobStoreName": "default",
       "strictContentTypeValidation": true,
-      "writePolicy": "allow"
+      "writePolicy": "ALLOW"
     },
     "docker": {
       "v1Enabled": false,
