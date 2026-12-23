@@ -27,7 +27,7 @@ curl --fail-with-body -sS -u "admin:${INIT_PASS}" \
 curl --fail-with-body -sS -u "admin:conformance-pass" \
   -X PUT "${API}/security/realms/active" \
   -H "Content-Type: application/json" \
-  -d '["NexusAuthenticatingRealm","NexusAuthorizingRealm","DockerToken"]'
+  -d '["NexusAuthenticatingRealm","DockerToken"]'
 
 # Create a hosted Docker/OCI repository listening on HTTP port 5000.
 curl --fail-with-body -sS -u "admin:conformance-pass" \
