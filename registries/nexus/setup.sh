@@ -23,6 +23,13 @@ curl --fail-with-body -sS -u "admin:${INIT_PASS}" \
   -H "Content-Type: text/plain" \
   -d "conformance-pass"
 
+# Accept the Nexus Community Edition EULA (required since 3.77.1+ for uploads/downloads).
+EULA_JSON=$(curl --fail-with-body -sS -u "admin:conformance-pass" "${API}/system/eula" | sed 's/"accepted":[[:space:]]*false/"accepted":true/')
+curl --fail-with-body -sS -u "admin:conformance-pass" \
+  -X POST "${API}/system/eula" \
+  -H "Content-Type: application/json" \
+  -d "$EULA_JSON"
+
 # Enable Docker Bearer Token Realm.
 curl --fail-with-body -sS -u "admin:conformance-pass" \
   -X PUT "${API}/security/realms/active" \
