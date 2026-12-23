@@ -14,10 +14,10 @@
     "commit": ""
   },
   "run": {
-    "timestamp": "2026-12-23T14:02:43.199273305Z",
-    "duration_seconds": 45.685426168,
+    "timestamp": "2026-12-23T22:01:21.408124917Z",
+    "duration_seconds": 41.241346829,
     "status": "error",
-    "error_message": "setup script failed: exit status 22\ncurl: (22) The requested URL returned error: 400\n",
+    "error_message": "setup script failed: exit status 22\ncurl: (22) The requested URL returned error: 400\nValidationErrorXO{id='*', message='\"Unknown realmIds: [NexusAuthorizingRealm]\"'}",
     "tls": "disabled",
     "has_html_report": false,
     "has_raw_yaml": false
