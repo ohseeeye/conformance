@@ -1,0 +1,17 @@
+id: nexus
+name: Sonatype Nexus OSS
+homepage: https://www.sonatype.com/products/sonatype-nexus-repository
+tier: self-hosted
+version: latest
+notes: Sonatype Nexus Repository 3 (OSS) with a hosted Docker/OCI repository on port 5000.
+
+target:
+  image: sonatype/nexus3:latest
+  port: 5000
+  healthcheck_port: 8081
+  healthcheck: /service/rest/v1/status
+  username: admin
+  password: conformance-pass
+  repo1: conformance/repo1
+  repo2: conformance/repo2
+  setup_script: setup.sh

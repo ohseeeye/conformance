@@ -493,12 +493,16 @@ func appendEnvAndMounts(args []string, baseDir string, env map[string]string, mo
 }
 
 func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, containerName string, logw io.Writer) (containerID string, hostPort int, err error) {
+	publishPort := reg.Target.HealthcheckPort
+	if publishPort <= 0 {
+		publishPort = reg.Target.Port
+	}
 	args := []string{
 		"run", "-d",
 		"--name", containerName,
 		"--network", networkName,
 		"--network-alias", reg.ID,
-		"-p", fmt.Sprintf("127.0.0.1:0:%d", reg.Target.Port),
+		"-p", fmt.Sprintf("127.0.0.1:0:%d", publishPort),
 	}
 
 	envKeys := make([]string, 0, len(reg.Target.Env))
@@ -536,7 +540,7 @@ func startSelfHosted(ctx context.Context, reg *config.Registry, networkName, con
 	}
 	containerID = strings.TrimSpace(out)
 
-	portOut, err := runCmd(ctx, "", "docker", "port", containerID, fmt.Sprintf("%d/tcp", reg.Target.Port))
+	portOut, err := runCmd(ctx, "", "docker", "port", containerID, fmt.Sprintf("%d/tcp", publishPort))
 	if err != nil {
 		_, _ = runCmd(context.Background(), "", "docker", "rm", "-f", containerID)
 		return "", 0, fmt.Errorf("inspecting mapped port: %w\n%s", err, portOut)

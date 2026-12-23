@@ -34,14 +34,15 @@ type Registry struct {
 // TargetConfig describes how to start or connect to a registry under test.
 type TargetConfig struct {
 	// Self-hosted single-container target (with optional sidecars and init step)
-	Image       string            `yaml:"image,omitempty" json:"image,omitempty"`
-	Port        int               `yaml:"port,omitempty" json:"port,omitempty"`
-	Args        []string          `yaml:"args,omitempty" json:"args,omitempty"`
-	Env         map[string]string `yaml:"env,omitempty" json:"env,omitempty"`
-	Mounts      []string          `yaml:"mounts,omitempty" json:"mounts,omitempty"`
-	Healthcheck string            `yaml:"healthcheck,omitempty" json:"healthcheck,omitempty"`
-	Sidecars    []SidecarConfig   `yaml:"sidecars,omitempty" json:"sidecars,omitempty"`
-	InitCmd     []string          `yaml:"init_cmd,omitempty" json:"init_cmd,omitempty"`
+	Image           string            `yaml:"image,omitempty" json:"image,omitempty"`
+	Port            int               `yaml:"port,omitempty" json:"port,omitempty"`
+	HealthcheckPort int               `yaml:"healthcheck_port,omitempty" json:"healthcheck_port,omitempty"`
+	Args            []string          `yaml:"args,omitempty" json:"args,omitempty"`
+	Env             map[string]string `yaml:"env,omitempty" json:"env,omitempty"`
+	Mounts          []string          `yaml:"mounts,omitempty" json:"mounts,omitempty"`
+	Healthcheck     string            `yaml:"healthcheck,omitempty" json:"healthcheck,omitempty"`
+	Sidecars        []SidecarConfig   `yaml:"sidecars,omitempty" json:"sidecars,omitempty"`
+	InitCmd         []string          `yaml:"init_cmd,omitempty" json:"init_cmd,omitempty"`
 
 	// Auth & remote / hook settings (usable by both self-hosted and managed targets)
 	Registry       string `yaml:"registry,omitempty" json:"registry,omitempty"`
