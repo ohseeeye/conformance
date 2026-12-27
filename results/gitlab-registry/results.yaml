@@ -1,8 +1,8 @@
 config:
-  registry: target-gitlab-registry-dnqeva31j52x:5000
+  registry: gitlab-registry:5000
   tls: disabled
-  repo1: conformance/gitlab-registry/dnqeva31j52x/repo1
-  repo2: conformance/gitlab-registry/dnqeva31j52x/repo2
+  repo1: conformance/gitlab-registry/dnvivm3o97js/repo1
+  repo2: conformance/gitlab-registry/dnvivm3o97js/repo2
   username: ""
   password: ""
   cacheAuth: true

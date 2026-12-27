@@ -1,8 +1,8 @@
 config:
-  registry: target-olareg-dnpj6bhqjv6r:5000
+  registry: olareg:5000
   tls: disabled
-  repo1: conformance/olareg/dnpj6bhqjv6r/repo1
-  repo2: conformance/olareg/dnpj6bhqjv6r/repo2
+  repo1: conformance/olareg/dnvivi47ag2t/repo1
+  repo2: conformance/olareg/dnvivi47ag2t/repo2
   username: ""
   password: ""
   cacheAuth: true
