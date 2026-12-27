@@ -91,7 +91,7 @@ data:
   Custom Fields: FAIL
   Data Field: FAIL
   Digest Algorithm sha512: FAIL
-  Empty Index: Pass
+  Empty Index: FAIL
   Image: FAIL
   Image Uncompressed: FAIL
   Image with Large Manifest: FAIL
